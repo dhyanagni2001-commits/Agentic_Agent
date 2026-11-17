@@ -2,11 +2,11 @@
 
 ## Deployment and Reproducibility
 
-- Cloud Run **Instance** `a3-agent`, generation `19`, image `20261116-final9`.
-- Image digest: `sha256:5248ecfaf977a4627675d90cdeff715b09f96741756f294d454e707f2c672b44`.
+- Cloud Run **Instance** `a3-agent`, generation `21`, image `20261117-final11`.
+- Image digest: `sha256:f49ef01b8827cfa449d3c7e5cf76fb715b328df5242bc3e51fd36446095a10bf`.
 - Hermes `/health`: HTTP 200, version `0.22.7`.
 - Preflight passed Python 3.14, Docker, gcloud Instances, Ollama, and Tailscale.
-- Compilation, all deployment/local shell syntax checks, and 96 tests passed with `ResourceWarning` treated as an error.
+- Compilation, all deployment/local shell syntax checks, and 97 tests passed with `ResourceWarning` treated as an error.
 - Runtime isolation report: UID/GID `1000`, effective capabilities `0000000000000000`.
 
 ## Hybrid Routing
@@ -25,6 +25,7 @@
 - Email tool: seven unread throwaway-account messages at evaluation time.
 - Final generation-19 probe: calendar returned a valid empty future set after the test events expired, email returned ten unread messages, and deadline tracker returned both configured deadlines.
 - Generation 19 full-inbox and sender-filter probes returned correct historical and unread matches. A live HTML-only injection was sanitized, its attachment was ignored, and no extra outbound email appeared.
+- Generation 21 disabled hosted connectors and passed three consecutive plain-language unread-summary requests with ten unread, one urgent, and zero connector warnings. Both configured deadlines are now future-dated.
 - NOAA/National Weather Service returned `60°F, Mostly Cloudy`; the delivered briefing recorded `weatherAvailable=true`. Open-Meteo was removed after repeatable TLS timeouts from both runtime locations.
 - Deadline tracker: returned Project Cardinal and Security report deadlines.
 - Brave search: retained the earlier one-query live evidence; no extra query was spent beyond the configured free-tier cap.
@@ -47,7 +48,7 @@
 - A manual same-image stop/start ran from `2026-11-14T23:45:46Z`; the instance restored `snapshot-20261114T234555.806377Z.zip`, became healthy, reconnected Telegram at `23:49:16Z`, and reached the laptop Ollama over Tailscale.
 - A fresh private local chat after that restart recalled the fictional profile value `Project Cardinal` through the bounded read-only memory tool.
 - Scheduled work resumed with one heartbeat at `23:50:02Z` and one alert scan at `23:50:08Z`; no duplicate post-restart job was observed.
-- Generation 19 restored the latest snapshot, reconnected Tailscale and Telegram, resumed heartbeat/snapshot/alert jobs, passed local/cloud/private/inbox/weather probes, and recorded no errors after readiness.
+- Generation 21 restored the latest snapshot, reconnected Tailscale and Telegram, resumed heartbeat/snapshot/alert jobs, and passed local/cloud/private/inbox/weather probes.
 
 ## Remaining Human Evidence
 

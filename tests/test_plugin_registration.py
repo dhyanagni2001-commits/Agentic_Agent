@@ -3,8 +3,9 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from plugins.a3 import _memory_recall, _weather, register
+from plugins.a3 import _email_payload, _memory_recall, _weather, register
 from plugins.a3.security import ApprovalStore, EmailSendPolicy
+from skills.email_skill import MailSummary
 import plugins.a3.hooks as hooks
 
 
@@ -87,6 +88,17 @@ class PluginRegistrationTests(unittest.TestCase):
         self.assertIn('"provider":"NOAA/National Weather Service"', result)
         self.assertIn("72°F", result)
         weather_mock.assert_called_once_with(34.0522, -118.2437, timezone_name="America/Los_Angeles")
+
+    def test_email_payload_makes_urgent_status_unambiguous(self):
+        messages = [
+            MailSummary("1", "one@example.com", "URGENT checkpoint", "today", "safe", True),
+            MailSummary("2", "two@example.com", "Newsletter", "today", "safe", False),
+        ]
+        payload = _email_payload(messages, scope="unread")
+        self.assertEqual(payload["messageCount"], 2)
+        self.assertEqual(payload["urgentCount"], 1)
+        self.assertEqual(payload["messages"][0]["priority"], "URGENT")
+        self.assertEqual(payload["messages"][1]["priority"], "NORMAL")
 
 
 if __name__ == "__main__":

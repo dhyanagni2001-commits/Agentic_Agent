@@ -4,7 +4,7 @@ Target 9–10 minutes; hard limit 12 minutes. Record USC Zoom locally, mute audi
 
 ## Before Recording
 
-- Confirm the 51-hour validator passed with no deployment/configuration change during that interval; keep the documented current `20261116-final9` image unchanged during recording and grading.
+- Confirm the 51-hour validator passed with no deployment/configuration change during that interval; keep the documented current `20261117-final11` image unchanged during recording and grading.
 - Keep Ollama, isolated Tailscale, and `caffeinate -dims` running.
 - Open the grader URL with the API key already entered, Telegram Desktop, Google Cloud Logs, and Terminal.
 - Create a fake test meeting 35–40 minutes ahead so its alert arrives during the recording.
@@ -38,7 +38,7 @@ gcloud logging read 'resource.type="cloud_run_instance" AND resource.labels.inst
 - Steps 1–5: Hardware UUID is present; health is Hermes `0.22.7`; Gemma is installed; final local and cloud probes passed.
 - Steps 6–10: The Ollama-off held route and recovered-local route are preserved in live routing evidence; the sanitized logging command is ready.
 - Step 11: `ollama ps` reports `gemma4-a3:e4b`, 100% GPU, context `65536`.
-- Steps 12–15: Telegram reconnected on generation 19; briefing delivered with live weather; proactive alert and recap evidence exist.
+- Steps 12–15: Telegram reconnected on generation 21; briefing delivered with live weather; proactive alert and recap evidence exist.
 - Step 16 remains a human recording action. Rehearse once, do not expose secrets, and stay under 12 minutes.
 
 ## Submission Comments

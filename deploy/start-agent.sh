@@ -20,6 +20,7 @@ HERMES="${HERMES_BIN:-/opt/hermes/.venv/bin/hermes}"
 "$HERMES" config set model.key_env CUSTOM_API_KEY >/dev/null
 "$HERMES" config set model.api_mode chat_completions >/dev/null
 "$HERMES" config set plugins.enabled '["a3"]' >/dev/null
+"$HERMES" config set tools.connectors.enabled false >/dev/null
 export CUSTOM_API_KEY="${API_SERVER_KEY:?API_SERVER_KEY is required}"
 export A3_ROUTER_API_KEY="$CUSTOM_API_KEY"
 export TELEGRAM_ALLOWED_USERS="${TELEGRAM_ALLOWED_USERS:-${TELEGRAM_ALLOWED_USER_ID:-}}"
@@ -27,7 +28,12 @@ export TELEGRAM_ALLOWED_USERS="${TELEGRAM_ALLOWED_USERS:-${TELEGRAM_ALLOWED_USER
 echo "{\"kind\":\"isolation_report\",\"timestamp\":\"$(date -u +%Y-%m-%dT%H:%M:%SZ)\",\"uid\":\"$(id -u)\",\"gid\":\"$(id -g)\",\"capabilities\":\"$(grep CapEff /proc/self/status | awk '{print $2}')\"}"
 echo "{\"kind\":\"lifecycle\",\"timestamp\":\"$(date -u +%Y-%m-%dT%H:%M:%SZ)\",\"reason\":\"startup\"}"
 python -c 'from memory.state import restore_latest; import os; p=restore_latest(os.environ["A3_SNAPSHOT_DIR"], os.environ["HERMES_HOME"]); print("restore", p or "none")'
-for profile_item in SOUL.md USER.md deadlines.md memory; do
+for profile_item in SOUL.md deadlines.md; do
+  if [ -e "/app/profile/$profile_item" ]; then
+    cp "/app/profile/$profile_item" "$HERMES_HOME/$profile_item"
+  fi
+done
+for profile_item in USER.md memory; do
   if [ ! -e "$HERMES_HOME/$profile_item" ] && [ -e "/app/profile/$profile_item" ]; then
     cp -R "/app/profile/$profile_item" "$HERMES_HOME/$profile_item"
   fi
