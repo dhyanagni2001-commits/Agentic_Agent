@@ -9,7 +9,7 @@
 | Security | 15 | Non-root container, private Ollama proxy, Secret Manager, untrusted-data isolation, allowlist, native human approval, replay/mutation tests, live browser denial, live non-allowlisted denial, and a successful Telegram Allow Once send. | 15 |
 | Skills | 15 | Calendar, email, Brave search, and deadline tracker work live with current fake data; the calendar includes overlapping events. | 15 |
 | Memory/scheduling | 15 | GCS snapshots, persisted profile/memory, deduplication, heartbeat, safe restore, automatic three-hour restarts, a validated 51-hour interval, and post-restore recall are present. | 15 |
-| Code/docs/demo | 10 | Reproducible setup, 91 tests, reports, runbook, and sanitized lifecycle evidence are present. Student narrative review and video remain. | 8 |
+| Code/docs/demo | 10 | Reproducible setup, 92 strict tests, reports, runbook, and sanitized lifecycle evidence are present. Student narrative review and video remain. | 8 |
 | Advanced option | 10 | Public Hermes skill tap is pinned, freshly installed, scanned, audited, and run on fake data. | 10 |
 | **Current honest score** | **100** | Core implementation and evidence pass; remaining deductions are for the student-reviewed narrative and required video evidence. | **97** |
 

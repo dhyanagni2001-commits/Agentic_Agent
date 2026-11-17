@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 from zoneinfo import ZoneInfo
 
-from deploy.web_ui import MAX_BODY, authorized, parse_content_length, run_job
+from deploy.web_ui import MAX_BODY, authorized, parse_content_length, run_job, validate_chat_body
 import jobs.scheduler as scheduler
 
 
@@ -17,6 +17,12 @@ class SchedulerAndWebTests(unittest.TestCase):
         for value in ("invalid", "-1", "1.5"):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 parse_content_length(value)
+
+    def test_chat_body_validation(self):
+        self.assertIsNone(validate_chat_body(b'{"messages":[]}'))
+        self.assertEqual(validate_chat_body(b"{"), "request body must be valid JSON")
+        self.assertEqual(validate_chat_body(b"[]"), "request body must be a JSON object")
+        self.assertEqual(validate_chat_body(None), "request body must be valid JSON")
 
     @patch.dict("os.environ", {"API_SERVER_KEY": "test-key"})
     def test_job_control_authentication_and_allowlist(self):

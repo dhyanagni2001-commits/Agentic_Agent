@@ -28,10 +28,10 @@ Course-provided scripts were consulted for required behavior; this repository's 
 
 ## Verification record
 
-- `.venv/bin/pytest -q`: 91 passing on Python 3.14.
+- `.venv/bin/pytest -q -W error::ResourceWarning`: 92 passing on Python 3.14.
 - `.venv/bin/python -m compileall -q router plugins skills jobs memory deploy tests evidence`: PASS.
 - Shell syntax for every `deploy/*.sh` and `local/*.sh`: PASS.
-- Current Cloud Run Instance image: `20261114-final5`, digest `sha256:ad76addf26f1cba03b4f7df698a3b9b44e78f116f4b6552af0303eb019814137`.
+- Current Cloud Run Instance image: `20261116-final6`, generation `16`, digest `sha256:c42b6abbcc03c3e8679d78d7382c42143049ee11c99e7e0a8892f0dad19f632e`.
 - Validated 51-hour image: `20261112-final3`, digest `sha256:0bf660fbee0f61666699c5aaa070d4900d136fa5ee16c10f6a34f1e07938817d`.
 - Real local, cloud, held, and recovered-local probes: `evidence/live-routing.json`.
 - Live skills/scheduler validation: `evidence/live-skills.json` and `evidence/live-validation.md`.
@@ -40,6 +40,8 @@ Course-provided scripts were consulted for required behavior; this repository's 
 ## Verification narrative
 
 I did more than run the generated code. I wrote adversarial tests for every routing branch, malformed and oversized HTTP requests, prompt injection, approval identity and payload binding, replay, calendar edge cases, concurrent deduplication, and malicious snapshot paths. I also traced real requests through the public endpoint and Cloud Logging, stopped Ollama to verify cloud fallback and private-task holding, planted an injection in the throwaway inbox, and performed a same-image cloud stop/start that restored GCS state, Telegram, scheduling, Tailscale, local inference, and the remembered project value.
+
+The final professor-style pass found one additional public-boundary defect: an authenticated top-level JSON array caused Hermes to raise an internal error. I added request-shape validation and a regression test, deployed generation 16, and verified that malformed JSON and non-object JSON now fail with HTTP 400 while valid local, cloud, private, calendar, email, and deadline requests still work.
 
 ## What I learned
 

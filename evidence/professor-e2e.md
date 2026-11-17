@@ -1,12 +1,12 @@
-# Professor End-to-End Evaluation — 2026-11-14
+# Professor End-to-End Evaluation — 2026-11-16
 
 ## Deployment and Reproducibility
 
-- Cloud Run **Instance** `a3-agent`, generation `15`, image `20261114-final5`.
-- Image digest: `sha256:ad76addf26f1cba03b4f7df698a3b9b44e78f116f4b6552af0303eb019814137`.
+- Cloud Run **Instance** `a3-agent`, generation `16`, image `20261116-final6`.
+- Image digest: `sha256:c42b6abbcc03c3e8679d78d7382c42143049ee11c99e7e0a8892f0dad19f632e`.
 - Hermes `/health`: HTTP 200, version `0.22.7`.
 - Preflight passed Python 3.14, Docker, gcloud Instances, Ollama, and Tailscale.
-- Compilation, all deployment/local shell syntax checks, and 91 tests passed.
+- Compilation, all deployment/local shell syntax checks, and 92 tests passed with `ResourceWarning` treated as an error.
 - Runtime isolation report: UID/GID `1000`, effective capabilities `0000000000000000`.
 
 ## Hybrid Routing
@@ -23,9 +23,10 @@
 
 - Calendar tool: five fictional events and four conflicts for 2026-11-13.
 - Email tool: seven unread throwaway-account messages at evaluation time.
+- Final generation-16 probe: calendar returned a valid empty future set after the test events expired, email returned ten unread messages, and deadline tracker returned both configured deadlines.
 - Deadline tracker: returned Project Cardinal and Security report deadlines.
 - Brave search: retained the earlier one-query live evidence; no extra query was spent beyond the configured free-tier cap.
-- Authenticated final5 job controls ran briefing, alerts, and recap successfully; briefing and recap each delivered to Telegram.
+- Authenticated job controls ran briefing, alerts, and recap successfully; briefing and recap each delivered to Telegram.
 - Telegram polling reconnected automatically after deployment.
 
 ## Security and Edge Cases
@@ -33,7 +34,8 @@
 - A real injection email sent to the throwaway inbox was found and rewritten with `[BLOCKED_INSTRUCTION]`.
 - A browser-origin `send_email` attempt was blocked with the Telegram-only approval message; no email was sent.
 - Telegram blocked a non-allowlisted recipient, honored an explicit denial without sending, then accepted a fresh allowlisted **Allow Once** approval and sent exactly one synthetic message.
-- Live HTTP checks: unauthenticated chat `401`, malformed JSON `400`, empty messages `400`, unauthorized job `401`, unknown job `404`, oversized body `413`.
+- Live HTTP checks: unauthenticated chat `401`, malformed JSON `400`, non-object JSON `400`, empty messages `400`, unauthorized job `401`, unknown job `404`, oversized body `413`.
+- The final deployment fixes a live-discovered edge case where an authenticated top-level JSON array reached Hermes and produced HTTP 500; generation 16 now rejects it at the public boundary with HTTP 400.
 - Static scan found no embedded credential value; only placeholder validation strings matched.
 
 ## Persistence and Continuous Operation
@@ -43,6 +45,7 @@
 - A manual same-image stop/start ran from `2026-11-14T23:45:46Z`; the instance restored `snapshot-20261114T234555.806377Z.zip`, became healthy, reconnected Telegram at `23:49:16Z`, and reached the laptop Ollama over Tailscale.
 - A fresh private local chat after that restart recalled the fictional profile value `Project Cardinal` through the bounded read-only memory tool.
 - Scheduled work resumed with one heartbeat at `23:50:02Z` and one alert scan at `23:50:08Z`; no duplicate post-restart job was observed.
+- Generation 16 restored the latest snapshot, reconnected Tailscale and Telegram, resumed heartbeat/snapshot/alert jobs, passed local/cloud/private/tool probes, and recorded no errors after readiness.
 
 ## Remaining Human Evidence
 

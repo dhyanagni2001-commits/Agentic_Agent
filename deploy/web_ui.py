@@ -41,6 +41,16 @@ def authorized(value: str | None) -> bool:
     return bool(expected) and hmac.compare_digest(value or "", f"Bearer {expected}")
 
 
+def validate_chat_body(body: bytes | None) -> str | None:
+    try:
+        payload = json.loads(body or b"")
+    except (json.JSONDecodeError, UnicodeDecodeError):
+        return "request body must be valid JSON"
+    if not isinstance(payload, dict):
+        return "request body must be a JSON object"
+    return None
+
+
 def run_job(job: str, authorization: str | None) -> tuple[int, dict[str, object]]:
     if not authorized(authorization):
         return 401, {"ok": False, "error": "unauthorized"}
@@ -99,6 +109,17 @@ class Handler(http.server.BaseHTTPRequestHandler):
             self.send_error(413)
             return
         body = self.rfile.read(length) if length else None
+        if self.command == "POST" and self.path == "/v1/chat/completions":
+            error = validate_chat_body(body)
+            if error:
+                payload = json.dumps({"detail": error}, separators=(",", ":")).encode()
+                self.send_response(400)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Cache-Control", "no-store")
+                self.send_header("Content-Length", str(len(payload)))
+                self.end_headers()
+                self.wfile.write(payload)
+                return
         headers = {key: value for key, value in self.headers.items() if key.lower() in {"authorization", "content-type"}}
         request = urllib.request.Request(BACKEND + self.path, data=body, headers=headers, method=self.command)
         response_headers = {}
