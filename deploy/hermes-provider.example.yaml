@@ -1,0 +1,12 @@
+providers:
+  a3-hybrid:
+    api: http://127.0.0.1:8082/v1
+    transport: chat_completions
+    default_model: a3-hybrid
+    key_env: CUSTOM_API_KEY
+
+auxiliary:
+  background_review:
+    enabled: false
+memory:
+  nudge_interval: 0

@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-11-14T09:47:03.560033+00:00",
+  "ok": false,
+  "errorType": "CalledProcessError",
+  "error": "Command '('gcloud', 'beta', 'run', 'instances', 'describe', 'a3-agent', '--project', 'bold-zoo-510918-h1', '--region', 'us-west1', '--format=json')' returned non-zero exit status 1.",
+  "consecutiveFailures": 3
+}

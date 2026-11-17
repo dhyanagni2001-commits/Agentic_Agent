@@ -1,0 +1,12 @@
+name: a3
+version: "1.0.0"
+description: "Fail-closed, Telegram-approved email sending for CSCI 599 Assignment 3."
+provides_hooks:
+  - pre_tool_call
+provides_tools:
+  - a3_calendar
+  - a3_email_unread
+  - a3_email_draft
+  - a3_web_search
+  - deadline_tracker
+  - send_email

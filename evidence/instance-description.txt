@@ -1,0 +1,15 @@
+Captured: 2026-11-14T23:39:44Z
+Project: bold-zoo-510918-h1
+Region: us-west1
+Resource type: Cloud Run Instance
+Instance: a3-agent
+URL: https://a3-agent-216451335427.us-west1.run.app
+Current image tag: 20261114-final5
+Current image digest: sha256:ad76addf26f1cba03b4f7df698a3b9b44e78f116f4b6552af0303eb019814137
+Current generation: 12
+Validated 51-hour image tag: 20261112-final3
+Validated 51-hour image digest: sha256:0bf660fbee0f61666699c5aaa070d4900d136fa5ee16c10f6a34f1e07938817d
+CPU / memory: 1 vCPU / 1 GiB
+State bucket: bold-zoo-510918-h1-a3-state
+Health: Hermes 0.22.7, HTTP 200
+Secret values intentionally omitted.

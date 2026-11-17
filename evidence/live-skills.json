@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-11-12T19:42:06+00:00",
+  "calendar": {
+    "ok": true,
+    "date": "2026-11-13",
+    "events": 5,
+    "conflicts": 4
+  },
+  "email": {
+    "ok": true,
+    "unreadSampleCount": 3,
+    "allPreviewsIsolated": true
+  },
+  "webSearch": {
+    "ok": true,
+    "resultCount": 1,
+    "monthlyQueriesUsedByAgent": 1,
+    "monthlyQueryLimit": 100
+  },
+  "deadlineTracker": {
+    "ok": true,
+    "deadlineCount": 2
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "measuredAt":"2026-11-12T18:16:00Z",
+  "method":"Public Cloud Run URL, full client turn, milliseconds",
+  "simple":{"route":"local/simple_task","cold":6267,"warm":[1389,604,540,501,1426],"warmMedian":604},
+  "private":{"route":"local/privacy_sensitive","cold":8877,"warm":[2964,3473,3595,1692,2232],"warmMedian":2964},
+  "planning":{"route":"cloud/reasoning_heavy","firstPostDeploy":6292,"warm":[9259,6924,5303,5530,10924],"warmMedian":6924}
+}

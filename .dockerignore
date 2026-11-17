@@ -1,0 +1,15 @@
+.git
+.env
+.env.*
+!.env.example
+.venv
+.tailscale
+__pycache__
+.pytest_cache
+*.egg-info
+*.pdf
+*.zip
+CSCI599_A3_Build_Guide.md
+evidence/*.jsonl
+evidence/*.log
+evidence/*.zip

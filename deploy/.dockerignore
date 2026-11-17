@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+!.env.example
+__pycache__
+.pytest_cache
+.venv
+evidence/*.jsonl
+evidence/*.log
+*.pdf
+*.zip

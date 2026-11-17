@@ -1,0 +1,60 @@
+$ /opt/hermes/.venv/bin/hermes skills tap add dhyanagni2001-commits/hermes-deadline-tracker
+Added tap: dhyanagni2001-commits/hermes-deadline-tracker
+
+$ /opt/hermes/.venv/bin/hermes skills install dhyanagni2001-commits/hermes-deadline-tracker/deadline-tracker --yes
+
+Fetching: dhyanagni2001-commits/hermes-deadline-tracker/deadline-tracker
+Quarantined to .hub/quarantine/deadline-tracker
+Running security scan...
+Scan: deadline-tracker
+(skills-sh/dhyanagni2001-commits/hermes-deadline-tracker/deadline-tracker/commun
+ity)  Verdict: SAFE
+  MEDIUM   execution      scripts/deadline_tracker.py:61 "result =
+subprocess.run("
+
+Decision: ALLOWED — Allowed (community source, safe verdict)
+Scan provenance: fresh; scanner skills-guard-v10; hash
+sha256:8dda46d8d540458fcbaf1079846d5b51409c84013c3d80e426cc9e8ec68014d5
+Source:
+https://github.com/dhyanagni2001-commits/hermes-deadline-tracker/tree/3d163f00cd
+0b7f8851257c55ad47d499fd188510/skills/deadline-tracker; scanned
+2026-11-11T04:32:02.196558+00:00; rules: python_subprocess
+╭───────────────────────────── Upstream Metadata ──────────────────────────────╮
+│ Repo: https://github.com/dhyanagni2001-commits/hermes-deadline-tracker       │
+│ Detail Page:                                                                 │
+│ https://skills.sh/dhyanagni2001-commits/hermes-deadline-tracker/deadline-tra │
+│ cker                                                                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+Installed: deadline-tracker
+Files: SKILL.md, scripts/deadline_tracker.py
+
+$ /opt/hermes/.venv/bin/hermes skills audit deadline-tracker
+
+Auditing 1 skill(s)...
+
+Scan: deadline-tracker
+(skills-sh/dhyanagni2001-commits/hermes-deadline-tracker/deadline-tracker/commun
+ity)  Verdict: SAFE
+  MEDIUM   execution      scripts/deadline_tracker.py:61 "result =
+subprocess.run("
+
+Decision: ALLOWED — Allowed (community source, safe verdict)
+
+$ python installed deadline tracker on fake data
+{
+  "deadlines": [
+    {
+      "daysRemaining": 5,
+      "due": "2026-11-15",
+      "name": "Demo milestone",
+      "repositoryDirty": null
+    },
+    {
+      "daysRemaining": 10,
+      "due": "2026-11-20",
+      "name": "Final report",
+      "repositoryDirty": null
+    }
+  ],
+  "warnings": []
+}

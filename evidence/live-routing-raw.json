@@ -1,0 +1,1574 @@
+[
+  {
+    "insertId": "6af5f51f0004f316167e5926",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "reasoning_heavy",
+      "requestId": "a3003aff03614081a669c316a238bbdc",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:19:27Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:19:27.466059472Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:19:27.324374Z"
+  },
+  {
+    "insertId": "6af5f523000798f8b8e11a0f",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 4173,
+      "reason": "reasoning_heavy",
+      "requestId": "a3003aff03614081a669c316a238bbdc",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:19:31Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:19:37.553258194Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:19:31.497912Z"
+  },
+  {
+    "insertId": "6af5f52400014b5662ae1c22",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "default_cloud",
+      "requestId": "6ef0c3825f034fa181605765902ae91f",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:19:32Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:19:32.127422512Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:19:32.084822Z"
+  },
+  {
+    "insertId": "6af5f524000bfa1d21266e1b",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 700,
+      "reason": "default_cloud",
+      "requestId": "6ef0c3825f034fa181605765902ae91f",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:19:32Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:19:32.796645716Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:19:32.784925Z"
+  },
+  {
+    "insertId": "6af5f5430002a20fc69d233b",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "reasoning_heavy",
+      "requestId": "5a3e9908f9c94602bd4880656a9a5eaf",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:20:03Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:03.433362595Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:03.172559Z"
+  },
+  {
+    "insertId": "6af5f545000354530929f3f5",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 2045,
+      "reason": "reasoning_heavy",
+      "requestId": "5a3e9908f9c94602bd4880656a9a5eaf",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:20:05Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:05.428206061Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:05.218195Z"
+  },
+  {
+    "insertId": "6af5f54500054c89d194615d",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "reasoning_heavy",
+      "requestId": "838444e3300f497f8b8f88995cf2dd29",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:20:05Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:05.428206061Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:05.347273Z"
+  },
+  {
+    "insertId": "6af5f545000a9aeda52f2f45",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 348,
+      "reason": "reasoning_heavy",
+      "requestId": "838444e3300f497f8b8f88995cf2dd29",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:20:05Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:05.759186294Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:05.695021Z"
+  },
+  {
+    "insertId": "6af5f56f0006acebb5f7f5d0",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "7c67cb3a7b304b049d772ecddf79aec6",
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:47Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:47.720177386Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:47.437483Z"
+  },
+  {
+    "insertId": "6af5f56f0006acfb2e343b62",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "7c67cb3a7b304b049d772ecddf79aec6",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:47Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:47.720177386Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:47.437499Z"
+  },
+  {
+    "insertId": "6af5f5700006e2e42ebd3e20",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "ec2b5e3603b246449d3cab9d32f4dccf",
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:48Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:48.722119384Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:48.451300Z"
+  },
+  {
+    "insertId": "6af5f5700006e2fad446eb24",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "ec2b5e3603b246449d3cab9d32f4dccf",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:48Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:48.722119384Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:48.451322Z"
+  },
+  {
+    "insertId": "6af5f5720007079eea690179",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "e187664c484f432587d941a5e47dac45",
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:50Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:50.716859715Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:50.460702Z"
+  },
+  {
+    "insertId": "6af5f572000707b10c730474",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "e187664c484f432587d941a5e47dac45",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:50Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:50.716859715Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:50.460721Z"
+  },
+  {
+    "insertId": "6af5f574000d957227dfacf4",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "2422c72eff6f42aca8e5f0f636b06e8c",
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:52Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:53.048087996Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:52.890226Z"
+  },
+  {
+    "insertId": "6af5f574000d9585b1354533",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "2422c72eff6f42aca8e5f0f636b06e8c",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:52Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:53.048087996Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:52.890245Z"
+  },
+  {
+    "insertId": "6af5f575000dbfe5824b9a18",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "7e90901e7ddb4838a400ad074a8835d5",
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:53Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:54.051545925Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:53.901093Z"
+  },
+  {
+    "insertId": "6af5f575000dbffefb9103d7",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "7e90901e7ddb4838a400ad074a8835d5",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:53Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:54.051545925Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:53.901118Z"
+  },
+  {
+    "insertId": "6af5f577000de757e3a027ca",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "02b448ff213b441ca494f32d6cf19a6f",
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:55Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:56.045617816Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:55.911191Z"
+  },
+  {
+    "insertId": "6af5f577000de76fcb8e3bd4",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "02b448ff213b441ca494f32d6cf19a6f",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:20:55Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:20:56.045617816Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:20:55.911215Z"
+  },
+  {
+    "insertId": "6af5f57c00082270e4537dc6",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "32e72ba7d2954d519dd97a59d6bfc99b",
+      "target": "held",
+      "timestamp": "2026-11-12T17:21:00Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:21:00.710999879Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:21:00.533104Z"
+  },
+  {
+    "insertId": "6af5f57c000822f77a650390",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "32e72ba7d2954d519dd97a59d6bfc99b",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:21:00Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:21:00.710999879Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:21:00.533239Z"
+  },
+  {
+    "insertId": "6af5f57d00084d8c421f9df1",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "d1f8a2e451944893919417ef1bf5c3e3",
+      "target": "held",
+      "timestamp": "2026-11-12T17:21:01Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:21:01.708964414Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:21:01.544140Z"
+  },
+  {
+    "insertId": "6af5f57d00084ef35ad978e7",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "d1f8a2e451944893919417ef1bf5c3e3",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:21:01Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:21:01.708964414Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:21:01.544499Z"
+  },
+  {
+    "insertId": "6af5f57f0008a8ed5bb042f7",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "abc1b943611d41b9a505b9d6cf65c051",
+      "target": "held",
+      "timestamp": "2026-11-12T17:21:03Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:21:03.720743075Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:21:03.567533Z"
+  },
+  {
+    "insertId": "6af5f57f0008a941d7f87f97",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "abc1b943611d41b9a505b9d6cf65c051",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:21:03Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd40cbda2b254a6919b8c04e79f89d5bb45711c4b0767248130fd8908891625119888db6df90159a1695731488f3bb90b41f24fc502ae25acf5c2ee9d23434113cedfd86014ddc8820bc55be4ff55196854ff844910da797"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:21:03.720743075Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:21:03.567617Z"
+  },
+  {
+    "insertId": "6af5f94900032156300376fd",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "reasoning_heavy",
+      "requestId": "ef0761fae25a4b84926dd6972310ffc9",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:37:13Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:13.311935345Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:13.205142Z"
+  },
+  {
+    "insertId": "6af5f94a0006a722b5c94c48",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 1231,
+      "reason": "reasoning_heavy",
+      "requestId": "ef0761fae25a4b84926dd6972310ffc9",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:37:14Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:14.645539254Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:14.436002Z"
+  },
+  {
+    "insertId": "6af5f94a00082626a5668d3d",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "default_cloud",
+      "requestId": "bf0460832bd14288b66160ad0f4d8754",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:37:14Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:14.645539254Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:14.534054Z"
+  },
+  {
+    "insertId": "6af5f94a000d455dde447beb",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 336,
+      "reason": "default_cloud",
+      "requestId": "bf0460832bd14288b66160ad0f4d8754",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:37:14Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:14.976928320Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:14.869725Z"
+  },
+  {
+    "insertId": "6af5f9590002a499283da511",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "18fcde5135b9464180ea2eeb7ec0432c",
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:29Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:29.295981951Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:29.173209Z"
+  },
+  {
+    "insertId": "6af5f9590002a4e256f8de38",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "18fcde5135b9464180ea2eeb7ec0432c",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:29Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:29.295981951Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:29.173282Z"
+  },
+  {
+    "insertId": "6af5f95a0004664de0ea8a7b",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "6623cf60744c4fbba33e0581c674b087",
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:30Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:30.630286454Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:30.288333Z"
+  },
+  {
+    "insertId": "6af5f95a000466790424bdb1",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "6623cf60744c4fbba33e0581c674b087",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:30Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:30.630286454Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:30.288377Z"
+  },
+  {
+    "insertId": "6af5f95c0005fec0643e67af",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "24821519415248e5a8d95608b4591494",
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:32Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:32.626363737Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:32.392896Z"
+  },
+  {
+    "insertId": "6af5f95c0005fef862947596",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "24821519415248e5a8d95608b4591494",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:32Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:32.626363737Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:32.392952Z"
+  },
+  {
+    "insertId": "6af5f95f000597b9e4b7d43e",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "1184dbccc96c42fb9bcd3a1e400bd671",
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:35Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:35.631538429Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:35.366521Z"
+  },
+  {
+    "insertId": "6af5f95f000597e3971bfc37",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "1184dbccc96c42fb9bcd3a1e400bd671",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:35Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:35.631538429Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:35.366563Z"
+  },
+  {
+    "insertId": "6af5f9600006f7b0b541c806",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "18e14a109559401fb847223d50d99b22",
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:36Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:36.621787651Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:36.456624Z"
+  },
+  {
+    "insertId": "6af5f9600006f7ecb13e066e",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "18e14a109559401fb847223d50d99b22",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:36Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:36.621787651Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:36.456684Z"
+  },
+  {
+    "insertId": "6af5f9620009cfb1344c7b15",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "b1e2fdc06dd744ab87e343cd158787a0",
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:38Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:38.953215456Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:38.642993Z"
+  },
+  {
+    "insertId": "6af5f9620009d01b426b7ae9",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "b1e2fdc06dd744ab87e343cd158787a0",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:38Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:38.953215456Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:38.643099Z"
+  },
+  {
+    "insertId": "6af5f967000eb8d00771550d",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "434c4b6c58434c9fb5e21c98d67a70c8",
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:43Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:44.280722510Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:43.964816Z"
+  },
+  {
+    "insertId": "6af5f967000eb93b2236530c",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "434c4b6c58434c9fb5e21c98d67a70c8",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:43Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:44.280722510Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:43.964923Z"
+  },
+  {
+    "insertId": "6af5f969000296208d8aaa6a",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "b2f7b1c7671f42569d40db5a0cdd240d",
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:45Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:45.580618420Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:45.169504Z"
+  },
+  {
+    "insertId": "6af5f96900029661375258ab",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "b2f7b1c7671f42569d40db5a0cdd240d",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:45Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:45.580618420Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:45.169569Z"
+  },
+  {
+    "insertId": "6af5f96b00054784901504c8",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "a9cf2241fe074e0ba02e936830097b77",
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:47Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:47.611473041Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:47.345988Z"
+  },
+  {
+    "insertId": "6af5f96b0005479a031b9735",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "a9cf2241fe074e0ba02e936830097b77",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:37:47Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd594e78ef118305cc272fc6e76df0e7f4a516363b819be1ddc24eac3d435130e5aa72bcfbaf1d7a83870f5c33ac473e578e7c48714ba027ee9f29bb3ce17b4b15c342e07859349b726398d02e829bf7e6b535869f0c739b19d0"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:37:47.611473041Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:37:47.346010Z"
+  },
+  {
+    "insertId": "6af5fc70000ab57a8485be75",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "reasoning_heavy",
+      "requestId": "3fd4b76dcfa641cfaa267ee2466dffa1",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:50:40Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:50:40.718192299Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:50:40.701818Z"
+  },
+  {
+    "insertId": "6af5fc71000d19668b183b41",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 1156,
+      "reason": "reasoning_heavy",
+      "requestId": "3fd4b76dcfa641cfaa267ee2466dffa1",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:50:41Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:50:42.055562686Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:50:41.858470Z"
+  },
+  {
+    "insertId": "6af5fc720008f4e43c7c77ce",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "default_cloud",
+      "requestId": "06cd3e768ad74071bfdcb6131e071af1",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:50:42Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:50:42.717153999Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:50:42.586980Z"
+  },
+  {
+    "insertId": "6af5fc730002edb2a15c7aa4",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 605,
+      "reason": "default_cloud",
+      "requestId": "06cd3e768ad74071bfdcb6131e071af1",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:50:43Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:50:43.382733023Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:50:43.191922Z"
+  },
+  {
+    "insertId": "6af5fc74000efe210e263930",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "reasoning_heavy",
+      "requestId": "23560724eadd45a49b6929a8da0729a1",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:50:44Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:50:45.048548476Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:50:44.982561Z"
+  },
+  {
+    "insertId": "6af5fc860004b3f67b990024",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 17326,
+      "reason": "reasoning_heavy",
+      "requestId": "23560724eadd45a49b6929a8da0729a1",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:51:02Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:51:02.371479218Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:51:02.308214Z"
+  },
+  {
+    "insertId": "6af5fc97000b5cfc1183e61f",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "3f9c043477d1483aac9e18ff8f3dddba",
+      "target": "held",
+      "timestamp": "2026-11-12T17:51:19Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:51:20.018110309Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:51:19.744700Z"
+  },
+  {
+    "insertId": "6af5fc97000b5e17e2f9a18e",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "3f9c043477d1483aac9e18ff8f3dddba",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:51:19Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:51:20.018110309Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:51:19.744983Z"
+  },
+  {
+    "insertId": "6af5fc97000cefce50492ad0",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "762387cc240542c7a1867c6b2eacb3b1",
+      "target": "held",
+      "timestamp": "2026-11-12T17:51:19Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:51:20.018110309Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:51:19.847822Z"
+  },
+  {
+    "insertId": "6af5fc97000cf01af3c69737",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 0,
+      "reason": "privacy_sensitive_local_unavailable",
+      "requestId": "762387cc240542c7a1867c6b2eacb3b1",
+      "succeeded": true,
+      "target": "held",
+      "timestamp": "2026-11-12T17:51:19Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:51:20.018110309Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:51:19.847898Z"
+  },
+  {
+    "insertId": "6af5fcb1000372fa51faf9bd",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "reasoning_heavy",
+      "requestId": "9db04a5cc8974cc89510d33c4918af2c",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:51:45Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:51:45.435550264Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:51:45.226042Z"
+  },
+  {
+    "insertId": "6af5fcb20009a95729ca2f2f",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 1407,
+      "reason": "reasoning_heavy",
+      "requestId": "9db04a5cc8974cc89510d33c4918af2c",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:51:46Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:51:46.656484373Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:51:46.633175Z"
+  },
+  {
+    "insertId": "6af5fcb2000abdf7f83e302c",
+    "jsonPayload": {
+      "kind": "route_decision",
+      "reason": "default_cloud",
+      "requestId": "d8438f69c6504dc9b4b81f265ed554be",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:51:46Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:51:46.989407838Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:51:46.703991Z"
+  },
+  {
+    "insertId": "6af5fcb30001d1cedf295ead",
+    "jsonPayload": {
+      "kind": "route_result",
+      "latencyMs": 415,
+      "reason": "default_cloud",
+      "requestId": "d8438f69c6504dc9b4b81f265ed554be",
+      "servedModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "succeeded": true,
+      "target": "cloud",
+      "timestamp": "2026-11-12T17:51:47Z"
+    },
+    "labels": {
+      "instanceId": "00e8a408bd3c1342540355425ce8f252181eb57826052fda361110bd8f6b8209f25ce51a023b979671d8ea7910787b41de0272f2a72fe585377469996cd86e538440a4699f4099f866ca1e1374166de45590276d67767ab7af5cc256"
+    },
+    "logName": "projects/bold-zoo-510918-h1/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T17:51:47.322506034Z",
+    "resource": {
+      "labels": {
+        "instance_name": "a3-agent",
+        "location": "us-west1",
+        "project_id": "bold-zoo-510918-h1"
+      },
+      "type": "cloud_run_instance"
+    },
+    "timestamp": "2026-11-12T17:51:47.119246Z"
+  }
+]

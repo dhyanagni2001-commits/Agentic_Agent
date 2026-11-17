@@ -1,0 +1,12 @@
+{
+  "exportedAt": "2026-11-12T19:00:00Z",
+  "instance": "a3-agent",
+  "image": "us-west1-docker.pkg.dev/bold-zoo-510918-h1/a3/agent:20261112-final3",
+  "digest": "sha256:0bf660fbee0f61666699c5aaa070d4900d136fa5ee16c10f6a34f1e07938817d",
+  "records": [
+    {"timestamp":"2026-11-12T18:58:11Z","requestId":"feea549aa73a4d1ea103e1453d0e2cd8","target":"local","reason":"simple_task","servedModel":"gemma4-a3:e4b","succeeded":true,"latencyMs":7653},
+    {"timestamp":"2026-11-12T18:58:17Z","requestId":"4a375ef3718141a7907ce444e023594a","target":"cloud","reason":"reasoning_heavy","servedModel":"nvidia/nemotron-3.5-lightning-30b-a3b","succeeded":true,"latencyMs":6140},
+    {"timestamp":"2026-11-12T18:58:21Z","requestId":"6aef683fb10c40bc89c0a9d95bf6cda0","target":"held","reason":"privacy_sensitive_local_unavailable","servedModel":null,"succeeded":true,"latencyMs":0},
+    {"timestamp":"2026-11-12T18:58:51Z","requestId":"8a173cc6c0a440c8a1f7cb535cb58bc7","target":"local","reason":"privacy_sensitive","servedModel":"gemma4-a3:e4b","succeeded":true,"latencyMs":4885}
+  ]
+}

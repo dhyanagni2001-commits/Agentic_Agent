@@ -1,0 +1,7 @@
+CRON_TZ=America/Los_Angeles
+*/5 * * * * python -m jobs.runner heartbeat
+*/10 * * * * python -m jobs.runner alerts
+30 7 * * * python -m jobs.runner briefing
+0 21 * * * python -m jobs.runner recap
+*/15 * * * * python -m jobs.runner snapshot
+0 */3 * * * /app/deploy/clean-restart.sh

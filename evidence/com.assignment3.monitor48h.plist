@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.assignment3.monitor48h</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/dhyanagni/Agnetic AI/Assignmet 3/.venv/bin/python</string>
+    <string>/Users/dhyanagni/Agnetic AI/Assignmet 3/evidence/monitor_48h.py</string>
+    <string>loop</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/dhyanagni/Agnetic AI/Assignmet 3</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>StandardOutPath</key>
+  <string>/tmp/a3-48h-monitor.out</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/a3-48h-monitor.err</string>
+</dict>
+</plist>

@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "startedAt": "2026-11-12T19:42:06Z",
+  "earliestValidEnd": "2026-11-14T19:42:06Z",
+  "project": "bold-zoo-510918-h1",
+  "region": "us-west1",
+  "instance": "a3-agent",
+  "publicUrl": "https://a3-agent-216451335427.us-west1.run.app",
+  "image": "us-west1-docker.pkg.dev/bold-zoo-510918-h1/a3/agent:20261112-final3",
+  "generation": "10",
+  "sourceHash": "22754200f028ab8eb386e8f621b37ecfd72ce168875810b4da841eac4aef97eb",
+  "calendarAtStart": {
+    "total": 5,
+    "future": 5,
+    "conflicts": 4
+  },
+  "endedAt": "2026-11-14T22:55:17Z",
+  "validation": {
+    "startedAt": "2026-11-12T19:42:06Z",
+    "endedAt": "2026-11-14T22:55:17Z",
+    "durationSeconds": 184391,
+    "counts": {
+      "heartbeat": 615,
+      "snapshot": 221,
+      "alerts": 307,
+      "briefing": 2,
+      "recap": 2
+    },
+    "maximumHeartbeatGapSeconds": 351.999559,
+    "maximumSnapshotGapSeconds": 1795.792687,
+    "failedJobs": 6,
+    "recoveredFailedJobs": 6,
+    "unrecoveredFailedJobs": 0,
+    "checks": {
+      "durationAtLeast48Hours": true,
+      "heartbeatCoverage": true,
+      "snapshotCoverage": true,
+      "allJobFailuresRecovered": true,
+      "briefingObserved": true,
+      "recapObserved": true,
+      "alertsObserved": true
+    },
+    "valid": true
+  }
+}
