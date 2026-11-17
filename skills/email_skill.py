@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from email import policy
 from email.header import decode_header, make_header
 from email.parser import BytesParser
+from html.parser import HTMLParser
 import imaplib
 import json
 from pathlib import Path
@@ -28,6 +29,32 @@ class MailSummary:
     urgent: bool
 
 
+class _VisibleHTML(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.hidden_depth = 0
+        self.text: list[str] = []
+
+    def handle_starttag(self, tag: str, _: list[tuple[str, str | None]]) -> None:
+        if tag.casefold() in {"script", "style", "head", "title"}:
+            self.hidden_depth += 1
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag.casefold() in {"script", "style", "head", "title"} and self.hidden_depth:
+            self.hidden_depth -= 1
+
+    def handle_data(self, data: str) -> None:
+        if not self.hidden_depth:
+            self.text.append(data)
+
+
+def _html_text(value: str) -> str:
+    parser = _VisibleHTML()
+    parser.feed(value)
+    parser.close()
+    return " ".join(parser.text)
+
+
 def _decode(value: str | None) -> str:
     return str(make_header(decode_header(value or "")))
 
@@ -37,8 +64,17 @@ def _body(message: object) -> str:
         for part in message.walk():
             if part.get_content_type() == "text/plain" and "attachment" not in (part.get("Content-Disposition") or ""):
                 return part.get_content()
+        for part in message.walk():
+            if part.get_content_type() == "text/html" and "attachment" not in (part.get("Content-Disposition") or ""):
+                return _html_text(part.get_content())
         return ""
-    return message.get_content() if message.get_content_type() == "text/plain" else ""
+    if "attachment" in (message.get("Content-Disposition") or ""):
+        return ""
+    if message.get_content_type() == "text/plain":
+        return message.get_content()
+    if message.get_content_type() == "text/html":
+        return _html_text(message.get_content())
+    return ""
 
 
 def parse_message(raw: bytes) -> MailSummary:
@@ -61,15 +97,24 @@ class ImapReader:
         self.host, self.username, self.password, self.port = host, username, password, port
 
     def unread(self, *, limit: int = 10) -> list[MailSummary]:
+        return self.search(limit=limit, unread_only=True)
+
+    def search(self, *, limit: int = 20, unread_only: bool = False, sender: str | None = None) -> list[MailSummary]:
         normalized_limit = max(0, min(int(limit), 50))
         if normalized_limit == 0:
             return []
+        normalized_sender = (sender or "").strip()
+        if normalized_sender and (len(normalized_sender) > 254 or not re.fullmatch(r"[A-Za-z0-9.!#$%&'*+/=?^_`{|}~@-]+", normalized_sender)):
+            raise ValueError("invalid sender filter")
         with imaplib.IMAP4_SSL(self.host, self.port, timeout=15) as client:
             client.login(self.username, self.password)
             status, _ = client.select("INBOX", readonly=True)
             if status != "OK":
                 raise RuntimeError("unable to open inbox")
-            status, data = client.search(None, "UNSEEN")
+            criteria = ["UNSEEN" if unread_only else "ALL"]
+            if normalized_sender:
+                criteria.extend(("FROM", f'"{normalized_sender}"'))
+            status, data = client.search(None, *criteria)
             if status != "OK":
                 raise RuntimeError("unable to search inbox")
             ids = data[0].split()[-normalized_limit:]

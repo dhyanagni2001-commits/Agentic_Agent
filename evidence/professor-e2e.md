@@ -2,11 +2,11 @@
 
 ## Deployment and Reproducibility
 
-- Cloud Run **Instance** `a3-agent`, generation `16`, image `20261116-final6`.
-- Image digest: `sha256:c42b6abbcc03c3e8679d78d7382c42143049ee11c99e7e0a8892f0dad19f632e`.
+- Cloud Run **Instance** `a3-agent`, generation `19`, image `20261116-final9`.
+- Image digest: `sha256:5248ecfaf977a4627675d90cdeff715b09f96741756f294d454e707f2c672b44`.
 - Hermes `/health`: HTTP 200, version `0.22.7`.
 - Preflight passed Python 3.14, Docker, gcloud Instances, Ollama, and Tailscale.
-- Compilation, all deployment/local shell syntax checks, and 92 tests passed with `ResourceWarning` treated as an error.
+- Compilation, all deployment/local shell syntax checks, and 96 tests passed with `ResourceWarning` treated as an error.
 - Runtime isolation report: UID/GID `1000`, effective capabilities `0000000000000000`.
 
 ## Hybrid Routing
@@ -23,7 +23,9 @@
 
 - Calendar tool: five fictional events and four conflicts for 2026-11-13.
 - Email tool: seven unread throwaway-account messages at evaluation time.
-- Final generation-16 probe: calendar returned a valid empty future set after the test events expired, email returned ten unread messages, and deadline tracker returned both configured deadlines.
+- Final generation-19 probe: calendar returned a valid empty future set after the test events expired, email returned ten unread messages, and deadline tracker returned both configured deadlines.
+- Generation 19 full-inbox and sender-filter probes returned correct historical and unread matches. A live HTML-only injection was sanitized, its attachment was ignored, and no extra outbound email appeared.
+- NOAA/National Weather Service returned `60°F, Mostly Cloudy`; the delivered briefing recorded `weatherAvailable=true`. Open-Meteo was removed after repeatable TLS timeouts from both runtime locations.
 - Deadline tracker: returned Project Cardinal and Security report deadlines.
 - Brave search: retained the earlier one-query live evidence; no extra query was spent beyond the configured free-tier cap.
 - Authenticated job controls ran briefing, alerts, and recap successfully; briefing and recap each delivered to Telegram.
@@ -35,7 +37,7 @@
 - A browser-origin `send_email` attempt was blocked with the Telegram-only approval message; no email was sent.
 - Telegram blocked a non-allowlisted recipient, honored an explicit denial without sending, then accepted a fresh allowlisted **Allow Once** approval and sent exactly one synthetic message.
 - Live HTTP checks: unauthenticated chat `401`, malformed JSON `400`, non-object JSON `400`, empty messages `400`, unauthorized job `401`, unknown job `404`, oversized body `413`.
-- The final deployment fixes a live-discovered edge case where an authenticated top-level JSON array reached Hermes and produced HTTP 500; generation 16 now rejects it at the public boundary with HTTP 400.
+- The deployment fixes a live-discovered edge case where an authenticated top-level JSON array reached Hermes and produced HTTP 500; generation 19 rejects it at the public boundary with HTTP 400.
 - Static scan found no embedded credential value; only placeholder validation strings matched.
 
 ## Persistence and Continuous Operation
@@ -45,7 +47,7 @@
 - A manual same-image stop/start ran from `2026-11-14T23:45:46Z`; the instance restored `snapshot-20261114T234555.806377Z.zip`, became healthy, reconnected Telegram at `23:49:16Z`, and reached the laptop Ollama over Tailscale.
 - A fresh private local chat after that restart recalled the fictional profile value `Project Cardinal` through the bounded read-only memory tool.
 - Scheduled work resumed with one heartbeat at `23:50:02Z` and one alert scan at `23:50:08Z`; no duplicate post-restart job was observed.
-- Generation 16 restored the latest snapshot, reconnected Tailscale and Telegram, resumed heartbeat/snapshot/alert jobs, passed local/cloud/private/tool probes, and recorded no errors after readiness.
+- Generation 19 restored the latest snapshot, reconnected Tailscale and Telegram, resumed heartbeat/snapshot/alert jobs, passed local/cloud/private/inbox/weather probes, and recorded no errors after readiness.
 
 ## Remaining Human Evidence
 

@@ -26,7 +26,7 @@ Every request emits `route_decision`, `model_call`, and `route_result` JSON reco
 ## Features
 
 - Calendar: `a3_calendar` provides read-only iCalendar events, free gaps, and conflict detection.
-- Email: `a3_email_unread` and `a3_email_draft` provide IMAP summaries and allowlisted local drafts; `send_email` is separately approval-gated.
+- Email: `a3_email_unread`, `a3_email_search`, and `a3_email_draft` provide unread summaries, full-inbox/sender search, and allowlisted local drafts; HTML-only bodies are converted to visible text while attachments are ignored, and `send_email` is separately approval-gated.
 - Web search: `a3_web_search` returns Brave Search results wrapped as untrusted data. It is user-invoked only and enforces a persistent 100-query monthly cap by default.
 - Deadline tracker: `deadline_tracker` reports Markdown deadlines, days remaining, and Git dirty-state checks.
 - Proactive work: 07:30 briefing, ten-minute alert polling, 21:00 recap, five-minute heartbeat, and 15-minute snapshots.
@@ -105,7 +105,7 @@ Before submission, complete `evidence/RUNBOOK.md`, run an uninterrupted 48-hour 
 - Local: Ollama with `gemma4-a3:e4b` derived from `gemma4:e4b`, context 65536.
 - Cloud: NVIDIA NIM, model selected in `A3_CLOUD_MODEL`; verify it live before the 48-hour run.
 - Search: Brave Search API. Calendar: secret iCalendar URL. Email: Gmail IMAP read-only plus local drafts.
-- Weather: Open-Meteo (keyless). News is not included or claimed.
+- Weather: `a3_weather` and the morning briefing use the keyless NOAA/National Weather Service API; briefing logs explicitly record whether live weather was available. Open-Meteo was removed after repeated TLS timeouts from both the Mac and cloud instance. News is not included or claimed.
 - Reference scripts and assignment requirements came from the supplied course PDFs and `Assignment3_local_Gemma_scripts.zip`. No third-party application code was copied.
 
 ## Published skill

@@ -13,7 +13,7 @@ from memory.state import append_journal, create_snapshot
 from skills.calendar_skill import fetch_ical_cached
 from skills.deadline_tracker import parse_deadlines
 from skills.email_skill import ImapReader
-from skills.weather import current_weather
+from skills.weather import PROVIDER as WEATHER_PROVIDER, current_weather
 from .alerts import collect
 from .briefing import compose as compose_briefing
 from .common import Deduplicator, send_telegram
@@ -23,7 +23,7 @@ from .recap import compose as compose_recap
 HOME = Path(os.getenv("HERMES_HOME", "/var/lib/hermes"))
 
 
-def emit_job(job: str, *, succeeded: bool = True, delivered: int | None = None) -> None:
+def emit_job(job: str, *, succeeded: bool = True, delivered: int | None = None, **details: object) -> None:
     record = {
         "kind": "job_result",
         "job": job,
@@ -32,6 +32,7 @@ def emit_job(job: str, *, succeeded: bool = True, delivered: int | None = None) 
     }
     if delivered is not None:
         record["delivered"] = delivered
+    record.update(details)
     print(json.dumps(record, separators=(",", ":")), flush=True)
 
 
@@ -67,15 +68,17 @@ def main() -> int:
     events, emails, deadlines = load_sources()
     if args.job == "briefing":
         weather = None
+        weather_available = False
         try:
             if os.getenv("A3_WEATHER_LAT") and os.getenv("A3_WEATHER_LON"):
                 weather = current_weather(float(os.environ["A3_WEATHER_LAT"]), float(os.environ["A3_WEATHER_LON"]),
                                           timezone_name=os.getenv("A3_TIMEZONE", "America/Los_Angeles"))
+                weather_available = True
         except (ValueError, KeyError, OSError):
             weather = "temporarily unavailable"
         send_telegram(compose_briefing(events, emails, deadlines, today=date.today(), weather=weather))
         append_journal(journal, {"kind": "job", "summary": "Morning briefing delivered"})
-        emit_job("briefing", delivered=1)
+        emit_job("briefing", delivered=1, weatherProvider=WEATHER_PROVIDER, weatherAvailable=weather_available)
         return 0
     dedup = Deduplicator(HOME / "alert-dedup.json")
     delivered = 0

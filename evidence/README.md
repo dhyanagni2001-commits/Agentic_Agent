@@ -11,7 +11,7 @@ Sanitized artifacts present now:
 - `live-validation.md`: routing, isolation, scheduler, snapshot, and test summary.
 - `skill-install-transcript.txt`: fresh tap add/install/security scan/run.
 - `telegram-delivery.md`: sanitized user-confirmed command, deadline-alert, email-alert, and health-check deliveries.
-- `professor-e2e.md`: final5 rubric-style live evaluation across routing, skills, jobs, security, recovery, and persistence.
+- `professor-e2e.md`: final-image rubric-style live evaluation across routing, skills, jobs, security, recovery, and persistence.
 - `48h-window.json`: immutable run metadata and passing final validation summary.
 - `48h-lifecycle.json`: sanitized 51-hour lifecycle, job, recovery, and coverage evidence.
 - `48h-lifecycle-raw.json`: full filtered Cloud Logging export retained for audit.

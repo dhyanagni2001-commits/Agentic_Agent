@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from plugins.a3 import _memory_recall, register
+from plugins.a3 import _memory_recall, _weather, register
 from plugins.a3.security import ApprovalStore, EmailSendPolicy
 import plugins.a3.hooks as hooks
 
@@ -30,6 +30,8 @@ class PluginRegistrationTests(unittest.TestCase):
         self.assertEqual(set(names), {
             "a3_calendar",
             "a3_email_unread",
+            "a3_email_search",
+            "a3_weather",
             "a3_email_draft",
             "a3_web_search",
             "a3_memory_recall",
@@ -73,6 +75,18 @@ class PluginRegistrationTests(unittest.TestCase):
                 result = _memory_recall({"topic": "project"})
         self.assertIn("Project Cardinal", result)
         self.assertNotIn("orange", result)
+
+    @patch("plugins.a3.current_weather", return_value="72°F, Clear")
+    def test_weather_tool_uses_configured_profile_location(self, weather_mock):
+        with patch.dict("os.environ", {
+            "A3_WEATHER_LAT": "34.0522",
+            "A3_WEATHER_LON": "-118.2437",
+            "A3_TIMEZONE": "America/Los_Angeles",
+        }):
+            result = _weather({})
+        self.assertIn('"provider":"NOAA/National Weather Service"', result)
+        self.assertIn("72°F", result)
+        weather_mock.assert_called_once_with(34.0522, -118.2437, timezone_name="America/Los_Angeles")
 
 
 if __name__ == "__main__":

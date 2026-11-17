@@ -69,11 +69,15 @@ class ExternalClientTests(unittest.TestCase):
         urlopen_mock.assert_not_called()
 
     def test_weather_formats_known_and_unknown_codes(self):
-        known = json.dumps({"current": {"temperature_2m": 70.4, "apparent_temperature": 69.5, "weather_code": 0}}).encode()
-        unknown = json.dumps({"current": {"temperature_2m": 70, "apparent_temperature": 70, "weather_code": 999}}).encode()
-        with patch("skills.weather.urlopen", side_effect=[FakeResponse(known), FakeResponse(unknown)]):
-            self.assertEqual(current_weather(34, -118), "70°F, feels 70°F, clear")
-            self.assertIn("unknown conditions", current_weather(34, -118))
+        point = json.dumps({"properties": {"forecastHourly": "https://api.weather.gov/gridpoints/LOX/154,44/forecast/hourly"}}).encode()
+        forecast = json.dumps({"properties": {"periods": [{
+            "temperature": 70.4, "temperatureUnit": "F", "shortForecast": "Clear",
+        }]}}).encode()
+        with patch("skills.weather.urlopen", side_effect=[FakeResponse(point), FakeResponse(forecast)]) as urlopen_mock:
+            self.assertEqual(current_weather(34, -118), "70°F, Clear")
+        self.assertEqual(urlopen_mock.call_count, 2)
+        self.assertIn("/points/34.0000,-118.0000", urlopen_mock.call_args_list[0].args[0].full_url)
+        self.assertEqual(urlopen_mock.call_args_list[0].args[0].headers["Accept"], "application/geo+json")
 
     def test_telegram_requires_configuration_without_network(self):
         with patch("jobs.common.urlopen") as urlopen_mock, patch.dict("os.environ", {}, clear=True), self.assertRaises(RuntimeError):
