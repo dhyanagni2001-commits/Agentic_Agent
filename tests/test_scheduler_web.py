@@ -57,7 +57,18 @@ class SchedulerAndWebTests(unittest.TestCase):
         zone = ZoneInfo("America/Los_Angeles")
         recap = scheduler.due_jobs(datetime(2026, 11, 12, 21, 0, tzinfo=zone))
         self.assertIn(("recap", "2026-11-12"), recap)
-        self.assertEqual(scheduler.due_jobs(datetime(2026, 11, 12, 21, 1, tzinfo=zone)), [])
+        self.assertEqual(scheduler.due_jobs(datetime(2026, 11, 12, 20, 59, tzinfo=zone)), [])
+        self.assertEqual(scheduler.due_jobs(datetime(2026, 11, 12, 23, 31, tzinfo=zone)), [])
+
+    def test_daily_jobs_catch_up_after_restart_but_run_once(self):
+        zone = ZoneInfo("America/Los_Angeles")
+        late = scheduler.due_jobs(datetime(2026, 11, 12, 7, 41, tzinfo=zone))
+        self.assertIn(("briefing", "2026-11-12"), late)
+        self.assertNotIn(("briefing", "2026-11-12"), scheduler.due_jobs(datetime(2026, 11, 12, 9, 31, tzinfo=zone)))
+        self.assertIn(("recap", "2026-11-12"), scheduler.due_jobs(datetime(2026, 11, 12, 21, 17, tzinfo=zone)))
+        state = {"briefing": "2026-11-12"}
+        pending = [job for job, key in late if state.get(job) != key]
+        self.assertNotIn("briefing", pending)
 
     def test_scheduler_state_round_trip_and_invalid_shape_recovery(self):
         with tempfile.TemporaryDirectory() as directory:

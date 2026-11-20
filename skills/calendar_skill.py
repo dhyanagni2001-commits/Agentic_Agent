@@ -137,10 +137,11 @@ def fetch_ical_cached(
     return parse_ical(payload.decode("utf-8", errors="replace"))
 
 
-def events_on(events: Iterable[Event], day: date) -> list[Event]:
+def events_on(events: Iterable[Event], day: date, *, timezone_name: str | None = None) -> list[Event]:
     selected = []
+    requested_zone = ZoneInfo(timezone_name) if timezone_name else None
     for event in events:
-        zone = event.start.tzinfo or timezone.utc
+        zone = requested_zone or event.start.tzinfo or timezone.utc
         day_start = datetime.combine(day, time.min, tzinfo=zone)
         day_end = day_start + timedelta(days=1)
         if event.start < day_end and event.end > day_start:
@@ -160,19 +161,26 @@ def conflicts(events: Iterable[Event]) -> list[tuple[Event, Event]]:
     return found
 
 
-def free_gaps(events: Iterable[Event], day: date, *, start_hour: int = 8, end_hour: int = 18) -> list[tuple[datetime, datetime]]:
+def free_gaps(
+    events: Iterable[Event],
+    day: date,
+    *,
+    start_hour: int = 8,
+    end_hour: int = 18,
+    timezone_name: str | None = None,
+) -> list[tuple[datetime, datetime]]:
     event_list = list(events)
-    zone = event_list[0].start.tzinfo if event_list else timezone.utc
+    zone = ZoneInfo(timezone_name) if timezone_name else (event_list[0].start.tzinfo if event_list else timezone.utc)
     cursor = datetime.combine(day, time(start_hour), tzinfo=zone)
     end_of_day = datetime.combine(day, time(end_hour), tzinfo=zone)
     gaps: list[tuple[datetime, datetime]] = []
-    for event in events_on(event_list, day):
+    for event in events_on(event_list, day, timezone_name=timezone_name):
         if event.end <= cursor or event.start >= end_of_day:
             continue
-        clipped_start = max(event.start, cursor)
+        clipped_start = max(event.start, cursor).astimezone(zone)
         if clipped_start > cursor:
             gaps.append((cursor, clipped_start))
-        cursor = max(cursor, min(event.end, end_of_day))
+        cursor = max(cursor, min(event.end, end_of_day)).astimezone(zone)
     if cursor < end_of_day:
         gaps.append((cursor, end_of_day))
     return gaps

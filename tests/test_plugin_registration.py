@@ -56,7 +56,7 @@ class PluginRegistrationTests(unittest.TestCase):
     def test_missing_platform_fails_closed_for_send(self):
         with tempfile.TemporaryDirectory() as directory:
             policy = EmailSendPolicy(ApprovalStore(Path(directory) / "approvals.db"), ["allowed@example.com"])
-            with patch.object(hooks, "_POLICY", policy), patch.dict("os.environ", {"HERMES_SESSION_PLATFORM": ""}):
+            with patch.object(hooks, "_POLICY", policy), patch.dict("os.environ", {"HERMES_SESSION_PLATFORM": "", "HERMES_HOME": directory}):
                 result = hooks.on_pre_tool_call(
                     "send_email",
                     {"to": "allowed@example.com", "subject": "Test", "body": "Body"},

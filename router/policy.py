@@ -15,17 +15,27 @@ PRIVACY_TERMS = frozenset(
         "credential",
         "diagnosis",
         "medical",
+        "passcode",
+        "passport",
         "password",
         "personal",
+        "pin",
         "private",
+        "privately",
+        "salary",
         "secret",
         "ssn",
         "token",
     }
 )
+PRIVACY_PHRASES = re.compile(
+    r"\b(social security|account number|credit card|card number|home address|routing number|diagnos[ei]s)\b",
+    re.I,
+)
 REASONING_PATTERNS = (
     re.compile(r"\bstep[ -]by[ -]step\b", re.I),
     re.compile(r"\b(analy[sz]e|compare|evaluate|investigate|plan|reason)\b", re.I),
+    re.compile(r"\b(essay|in[- ]depth|detailed|thorough(ly)?|think carefully|pros and cons|trade-?offs?)\b", re.I),
     re.compile(r"\b(use|call|search|check)\b.{0,25}\b(tool|calendar|email|web|deadline)", re.I),
 )
 WORD_RE = re.compile(r"[A-Za-z0-9_'-]+")
@@ -53,8 +63,10 @@ class RouterPolicy:
         local_context_tokens: int = 65_536,
         simulate_429_file: str | Path | None = None,
         simple_max_tokens: int = 80,
+        cloud_fallback_model: str | None = None,
     ) -> None:
         self.local_model = local_model
+        self.cloud_fallback_model = cloud_fallback_model or None
         self.cloud_model = cloud_model
         self.local_context_tokens = local_context_tokens
         self.simulate_429_file = Path(simulate_429_file) if simulate_429_file else None
@@ -83,7 +95,39 @@ class RouterPolicy:
 
     @staticmethod
     def is_private(text: str) -> bool:
-        return bool(PRIVACY_TERMS.intersection(word.lower() for word in WORD_RE.findall(text)))
+        if PRIVACY_PHRASES.search(text):
+            return True
+        for word in WORD_RE.findall(text):
+            word = word.lower().strip("'-")
+            candidates = {word}
+            if word.endswith("'s"):
+                candidates.add(word[:-2])
+            if word.endswith("es"):
+                candidates.add(word[:-2])
+            if word.endswith("s"):
+                candidates.add(word[:-1])
+            if PRIVACY_TERMS.intersection(candidates):
+                return True
+        return False
+
+    @classmethod
+    def private_turns(cls, messages: Iterable[Mapping[str, object]]) -> tuple[bool, bool]:
+        """Return (latest user turn is private, any earlier user turn is private).
+
+        Hermes resends the whole conversation on every model call, so one
+        private user turn makes every later call in that conversation private.
+        Tool results and system prompts are not scanned: they are not user
+        disclosures, and scanning them would hold routine inbox summaries.
+        """
+        user_texts = [
+            content if isinstance(content, str) else str(content)
+            for message in messages
+            if message.get("role") == "user"
+            for content in [message.get("content", "")]
+        ]
+        if not user_texts:
+            return False, False
+        return cls.is_private(user_texts[-1]), any(cls.is_private(text) for text in user_texts[:-1])
 
     @staticmethod
     def is_reasoning_heavy(text: str, has_tools: bool = False) -> bool:
@@ -103,19 +147,27 @@ class RouterPolicy:
         token_count = self.estimate_tokens(messages)
         text = self.last_user_text(messages)
         user_token_count = self.estimate_tokens(({"content": text},))
-        private = self.is_private(text)
+        latest_private, history_private = self.private_turns(messages)
+        private = latest_private or history_private
+        private_reason = "privacy_sensitive" if latest_private else "privacy_sensitive_history"
         simulated = bool(self.simulate_429_file and self.simulate_429_file.is_file())
 
         if cloud_rate_limited or simulated:
             if local_available:
                 return RouteDecision("local", "rate_limited", self.local_model)
+            if private:
+                return RouteDecision("held", f"{private_reason}_local_unavailable", None)
+            if self.cloud_fallback_model:
+                # The primary cloud model is rate limited and the laptop is off:
+                # non-private work still gets an answer from the second cloud model.
+                return RouteDecision("cloud", "rate_limited_cloud_fallback", self.cloud_fallback_model)
             return RouteDecision("held", "rate_limited_local_unavailable", None)
         if private:
             if token_count > self.local_context_tokens:
-                return RouteDecision("held", "privacy_sensitive_context_too_long", None)
+                return RouteDecision("held", f"{private_reason}_context_too_long", None)
             if local_available:
-                return RouteDecision("local", "privacy_sensitive", self.local_model)
-            return RouteDecision("held", "privacy_sensitive_local_unavailable", None)
+                return RouteDecision("local", private_reason, self.local_model)
+            return RouteDecision("held", f"{private_reason}_local_unavailable", None)
         if token_count > self.local_context_tokens:
             return RouteDecision("cloud", "long_context", self.cloud_model)
         if self.is_reasoning_heavy(text, has_tools):

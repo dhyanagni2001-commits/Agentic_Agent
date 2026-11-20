@@ -21,6 +21,20 @@ HERMES="${HERMES_BIN:-/opt/hermes/.venv/bin/hermes}"
 "$HERMES" config set model.api_mode chat_completions >/dev/null
 "$HERMES" config set plugins.enabled '["a3"]' >/dev/null
 "$HERMES" config set tools.connectors.enabled false >/dev/null
+# Least privilege: no built-in terminal, code execution, file, browser, delegation,
+# or URL-fetch tools on any surface. The secrets live in this process's
+# environment, so a prompt-injected email must not be able to reach a shell.
+# send_email (a3-email) exists only on Telegram, where a human approves each send.
+"$HERMES" config set platform_toolsets.api_server '["memory","a3-personal"]' >/dev/null
+"$HERMES" config set platform_toolsets.telegram '["memory","a3-personal","a3-email"]' >/dev/null
+"$HERMES" config set platform_toolsets.cron '[]' >/dev/null
+"$HERMES" config set platform_toolsets.cli '[]' >/dev/null
+for platform in api_server telegram cron cli; do
+  "$HERMES" config set "known_plugin_toolsets.$platform" '["a3-personal","a3-email"]' >/dev/null
+done
+# Nine tools fit comfortably in context; expose them directly instead of behind
+# the tool_search/tool_call bridge, which small local models use unreliably.
+"$HERMES" config set tools.tool_search.enabled off >/dev/null
 export CUSTOM_API_KEY="${API_SERVER_KEY:?API_SERVER_KEY is required}"
 export A3_ROUTER_API_KEY="$CUSTOM_API_KEY"
 export TELEGRAM_ALLOWED_USERS="${TELEGRAM_ALLOWED_USERS:-${TELEGRAM_ALLOWED_USER_ID:-}}"
@@ -71,7 +85,8 @@ trap 'shutdown; exit 0' TERM INT
 STARTED_AT=$(date +%s)
 while kill -0 "$AGENT_PID" 2>/dev/null && kill -0 "$WEB_PID" 2>/dev/null && kill -0 "$ROUTER_PID" 2>/dev/null && kill -0 "$SCHEDULER_PID" 2>/dev/null; do
   NOW=$(date +%s)
-  if [ $((NOW - STARTED_AT)) -ge "${A3_CLEAN_RESTART_SECONDS:-10800}" ]; then
+  # A3_CLEAN_RESTART_SECONDS=0 disables the planned restart (grading window: no restarts).
+  if [ "${A3_CLEAN_RESTART_SECONDS:-10800}" -gt 0 ] && [ $((NOW - STARTED_AT)) -ge "${A3_CLEAN_RESTART_SECONDS:-10800}" ]; then
     echo '{"kind":"lifecycle","reason":"scheduled_clean_restart"}'
     shutdown
     exit 75

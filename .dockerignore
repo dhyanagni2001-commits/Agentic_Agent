@@ -13,3 +13,7 @@ CSCI599_A3_Build_Guide.md
 evidence/*.jsonl
 evidence/*.log
 evidence/*.zip
+*.mp4
+*.mov
+*.INVALID_DO_NOT_USE
+evidence/live-skill-state

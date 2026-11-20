@@ -164,3 +164,74 @@ class RouterApiTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CloudFailureFallbackTests(unittest.TestCase):
+    def setUp(self):
+        router_app._cloud_cooldown_until = 0.0
+
+    def tearDown(self):
+        router_app._cloud_cooldown_until = 0.0
+        health.update(True, "test_reset")
+
+    def _run(self, responses, messages, *, local_up, fallback_model=None):
+        calls = []
+
+        def client_factory(*, local):
+            key = "local" if local else "cloud"
+            return FakeClient(responses[key].pop(0) if isinstance(responses[key], list) else responses[key], calls=calls)
+
+        health.update(local_up, "test")
+        with (
+            patch.object(router_app, "check_local_once", new=AsyncMock(return_value=local_up)),
+            patch.object(router_app, "_client", side_effect=client_factory),
+            patch.object(router_app, "CLOUD_FALLBACK_MODEL", fallback_model),
+            patch.object(router_app.policy, "cloud_fallback_model", fallback_model),
+            patch.object(router_app.health, "update", lambda *a, **k: None),
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "test-cloud-key"}),
+            TestClient(app) as client,
+        ):
+            response = client.post("/v1/chat/completions", json={"messages": messages})
+        return response, calls
+
+    def test_real_cloud_429_is_served_by_local_and_starts_cooldown(self):
+        ok = httpx.Response(200, json={"choices": [{"message": {"content": "local"}}]})
+        limited = httpx.Response(429, headers={"retry-after": "45"}, json={"error": "rate"})
+        response, calls = self._run({"cloud": limited, "local": ok},
+                                    [{"role": "user", "content": "Explain step by step why the sky is blue"}], local_up=True)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.headers["x-a3-route"], "local")
+        self.assertEqual(response.headers["x-a3-reason"], "cloud_429_local_fallback")
+        self.assertTrue(router_app._cloud_cooling_down())
+        decision = router_app.policy.decide([{"role": "user", "content": "analyze this"}], local_available=True,
+                                            cloud_rate_limited=router_app._cloud_cooling_down())
+        self.assertEqual((decision.target, decision.reason), ("local", "rate_limited"))
+
+    def test_cloud_429_with_laptop_off_uses_second_cloud_model(self):
+        limited = httpx.Response(429, json={"error": "rate"})
+        ok = httpx.Response(200, json={"choices": [{"message": {"content": "fallback"}}]})
+        response, calls = self._run({"cloud": [limited, ok], "local": ok},
+                                    [{"role": "user", "content": "Explain step by step why the sky is blue"}],
+                                    local_up=False, fallback_model="backup/model")
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.headers["x-a3-reason"], "cloud_429_fallback_model")
+        self.assertEqual([call[1]["json"]["model"] for call in calls], [router_app.CLOUD_MODEL, "backup/model"])
+
+    def test_cooldown_with_laptop_off_routes_public_to_second_model_and_holds_private(self):
+        router_app._cloud_cooldown_until = router_app.time.monotonic() + 60
+        ok = httpx.Response(200, json={"choices": [{"message": {"content": "fallback"}}]})
+        response, calls = self._run({"cloud": ok, "local": ok}, [{"role": "user", "content": "What is 12 times 9?"}],
+                                    local_up=False, fallback_model="backup/model")
+        self.assertEqual(response.headers["x-a3-reason"], "rate_limited_cloud_fallback")
+        self.assertEqual(calls[0][1]["json"]["model"], "backup/model")
+        response, calls = self._run({"cloud": ok, "local": ok}, [{"role": "user", "content": "my password is 1234"}],
+                                    local_up=False, fallback_model="backup/model")
+        self.assertEqual(response.headers["x-a3-route"], "held")
+        self.assertEqual(calls, [])
+
+    def test_cloud_500_without_any_fallback_returns_provider_error(self):
+        failed = httpx.Response(503, json={"error": "down"})
+        response, calls = self._run({"cloud": failed, "local": failed},
+                                    [{"role": "user", "content": "Explain step by step why the sky is blue"}], local_up=False)
+        self.assertEqual(response.status_code, 503)
+        self.assertEqual(len(calls), 1)

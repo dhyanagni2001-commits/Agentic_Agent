@@ -9,7 +9,7 @@ from typing import Any
 
 
 LOGGER = logging.getLogger("a3.routing")
-ALLOWED_FIELDS = frozenset({"latencyMs", "reason", "servedModel", "succeeded", "target"})
+ALLOWED_FIELDS = frozenset({"latencyMs", "reason", "servedModel", "succeeded", "target", "toolCount", "toolNames"})
 
 
 def emit(kind: str, request_id: str, **fields: Any) -> None:

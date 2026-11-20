@@ -40,9 +40,14 @@ def due_jobs(now: datetime) -> list[tuple[str, str]]:
         jobs.append(("heartbeat", now.strftime("%Y-%m-%dT%H:%M")))
     if now.minute % 10 == 0:
         jobs.append(("alerts", now.strftime("%Y-%m-%dT%H:%M")))
-    if (now.hour, now.minute) == (7, 30):
+    # Daily jobs use a catch-up window, not a single minute: if a planned 3-hour
+    # restart or a platform restart overlaps 07:30 or 21:00, the job still runs
+    # once when the scheduler comes back. The date key in persisted (and
+    # snapshotted) scheduler state prevents a second run the same day.
+    minutes = now.hour * 60 + now.minute
+    if 7 * 60 + 30 <= minutes < 9 * 60 + 30:
         jobs.append(("briefing", now.strftime("%Y-%m-%d")))
-    if (now.hour, now.minute) == (21, 0):
+    if 21 * 60 <= minutes < 23 * 60 + 30:
         jobs.append(("recap", now.strftime("%Y-%m-%d")))
     if now.minute % 15 == 0:
         jobs.append(("snapshot", now.strftime("%Y-%m-%dT%H:%M")))

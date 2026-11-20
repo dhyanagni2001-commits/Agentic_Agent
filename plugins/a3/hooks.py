@@ -10,6 +10,8 @@ import os
 from pathlib import Path
 from typing import Any, Mapping
 
+from memory.state import append_journal
+
 from .security import ApprovalStore, EmailSendPolicy
 
 
@@ -34,7 +36,18 @@ def on_pre_tool_call(
             current_platform = session_surface()
         except ImportError:
             current_platform = os.getenv("HERMES_SESSION_PLATFORM", "")
-    return _POLICY.evaluate_hermes(tool_name, args, platform=current_platform)
+    decision = _POLICY.evaluate_hermes(tool_name, args, platform=current_platform)
+    if decision and decision.get("action") == "block":
+        recipient = EmailSendPolicy.recipient(args) or "an unlisted recipient"
+        try:
+            append_journal(Path(os.getenv("HERMES_HOME", str(_HOME))) / "journal.jsonl", {
+                "kind": "email_blocked",
+                "waiting": True,
+                "summary": f"An email send to {recipient} was blocked ({current_platform or 'unknown surface'}); approve sends only in Telegram",
+            })
+        except OSError:
+            pass
+    return decision
 
 
 def on_human_approval(approval_id: str, approver_id: str, **_: Any) -> dict[str, str]:

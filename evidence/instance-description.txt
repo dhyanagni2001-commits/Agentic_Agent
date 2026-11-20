@@ -1,15 +1,20 @@
-Captured: 2026-11-17T17:05:00Z
+Captured: 2026-11-19T04:40:00Z
 Project: bold-zoo-510918-h1
 Region: us-west1
 Resource type: Cloud Run Instance
 Instance: a3-agent
 URL: https://a3-agent-216451335427.us-west1.run.app
-Current image tag: 20261117-final11
-Current image digest: sha256:f49ef01b8827cfa449d3c7e5cf76fb715b328df5242bc3e51fd36446095a10bf
-Current generation: 21
+Submitted (final) image tag: 20261118-final26
+Submitted image digest: sha256:16f3d57c7bbafd2ae86ba3a94c4e36c646f91183510d241c515f2ba7b8d3081e
+Current generation: 38
+Previous build: 20261118-final25, generation 37 (identical code; video recorded on it). Only setting changed: A3_BRAVE_MONTHLY_QUERY_LIMIT 1 -> 100
+Service account: a3-agent@bold-zoo-510918-h1.iam.gserviceaccount.com
 Validated 51-hour image tag: 20261112-final3
 Validated 51-hour image digest: sha256:0bf660fbee0f61666699c5aaa070d4900d136fa5ee16c10f6a34f1e07938817d
 CPU / memory: 1 vCPU / 1 GiB
-State bucket: bold-zoo-510918-h1-a3-state
+State bucket: bold-zoo-510918-h1-a3-state, mounted at /mnt/agent-state (1 volume)
+Planned clean restart: disabled for the grading window (A3_CLEAN_RESTART_SECONDS=0)
+Cloud fallback model: nvidia/nemotron-3-ultra-550b-a55b (primary nvidia/nemotron-3.5-lightning-30b-a3b)
+Cloud Logging retention: 90 days (raised 2026-11-18 so the 51-hour window's original logs stay available)
 Health: Hermes 0.22.7, HTTP 200
 Secret values intentionally omitted.

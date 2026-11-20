@@ -8,8 +8,25 @@ import os
 from pathlib import Path
 import tempfile
 import time
+from datetime import date, datetime, timezone
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
+
+
+DEFAULT_TIMEZONE = "America/Los_Angeles"
+
+
+def local_now(*, now: datetime | None = None, timezone_name: str | None = None) -> datetime:
+    zone = ZoneInfo(timezone_name or os.getenv("A3_TIMEZONE", DEFAULT_TIMEZONE))
+    current = now or datetime.now(timezone.utc)
+    if current.tzinfo is None:
+        raise ValueError("now must be timezone-aware")
+    return current.astimezone(zone)
+
+
+def local_date(*, now: datetime | None = None, timezone_name: str | None = None) -> date:
+    return local_now(now=now, timezone_name=timezone_name).date()
 
 
 def send_telegram(text: str, *, token: str | None = None, chat_id: str | None = None) -> None:

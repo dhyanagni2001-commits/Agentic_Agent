@@ -1,0 +1,4144 @@
+{
+  "summary": {
+    "startedAt": "2026-11-19T04:33:56Z",
+    "endedAt": "2026-11-20T06:03:04Z",
+    "durationSeconds": 91748,
+    "counts": {
+      "heartbeat": 306,
+      "snapshot": 102,
+      "alerts": 153,
+      "briefing": 1,
+      "recap": 2
+    },
+    "maximumHeartbeatGapSeconds": 300.870936,
+    "maximumSnapshotGapSeconds": 954.28489,
+    "failedJobs": 0,
+    "recoveredFailedJobs": 0,
+    "unrecoveredFailedJobs": 0,
+    "checks": {
+      "heartbeatCoverage": true,
+      "snapshotCoverage": true,
+      "allJobFailuresRecovered": true,
+      "briefingObserved": true,
+      "recapObserved": true,
+      "alertsObserved": true
+    },
+    "valid": true,
+    "restarts": 0,
+    "routes": {
+      "local/simple_task": 6,
+      "local/privacy_sensitive": 2,
+      "cloud/reasoning_heavy": 4
+    },
+    "build": {
+      "imageTag": "20261118-final26",
+      "generation": "38"
+    }
+  },
+  "records": [
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T04:35:02.339966+00:00",
+      "logTimestamp": "2026-11-19T04:35:02.340085Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T04:40:00.576240+00:00",
+      "logTimestamp": "2026-11-19T04:40:00.576365Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T04:40:10.803820+00:00",
+      "logTimestamp": "2026-11-19T04:40:10.803980Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T04:45:00.963558+00:00",
+      "logTimestamp": "2026-11-19T04:45:00.963330Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T04:45:01.607302+00:00",
+      "logTimestamp": "2026-11-19T04:45:01.607061Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T04:50:00.763754+00:00",
+      "logTimestamp": "2026-11-19T04:50:00.763714Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T04:50:01.741307+00:00",
+      "logTimestamp": "2026-11-19T04:50:01.741286Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T04:55:00.881146+00:00",
+      "logTimestamp": "2026-11-19T04:55:00.881558Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:00:01.052425+00:00",
+      "logTimestamp": "2026-11-19T05:00:01.052289Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:00:02.532143+00:00",
+      "logTimestamp": "2026-11-19T05:00:02.532Z"
+    },
+    {
+      "delivered": 1,
+      "kind": "job_result",
+      "job": "recap",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:00:03.925011+00:00",
+      "logTimestamp": "2026-11-19T05:00:03.924874Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:00:04.612615+00:00",
+      "logTimestamp": "2026-11-19T05:00:04.612401Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:05:00.771775+00:00",
+      "logTimestamp": "2026-11-19T05:05:00.771793Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:10:00.931605+00:00",
+      "logTimestamp": "2026-11-19T05:10:00.931783Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:10:01.857111+00:00",
+      "logTimestamp": "2026-11-19T05:10:01.857280Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:15:00.989257+00:00",
+      "logTimestamp": "2026-11-19T05:15:00.989135Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:15:01.654291+00:00",
+      "logTimestamp": "2026-11-19T05:15:01.654126Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:20:00.799010+00:00",
+      "logTimestamp": "2026-11-19T05:20:00.799019Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:20:01.905773+00:00",
+      "logTimestamp": "2026-11-19T05:20:01.905793Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:25:01.076989+00:00",
+      "logTimestamp": "2026-11-19T05:25:01.077251Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:30:00.238367+00:00",
+      "logTimestamp": "2026-11-19T05:30:00.238254Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:30:02.045891+00:00",
+      "logTimestamp": "2026-11-19T05:30:02.045780Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:30:02.727279+00:00",
+      "logTimestamp": "2026-11-19T05:30:02.727138Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:35:00.878458+00:00",
+      "logTimestamp": "2026-11-19T05:35:00.878540Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:40:01.039961+00:00",
+      "logTimestamp": "2026-11-19T05:40:01.040397Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:40:40.719783+00:00",
+      "logTimestamp": "2026-11-19T05:40:40.721249Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:45:00.884111+00:00",
+      "logTimestamp": "2026-11-19T05:45:00.884079Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:45:01.581820+00:00",
+      "logTimestamp": "2026-11-19T05:45:01.581714Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:50:00.743952+00:00",
+      "logTimestamp": "2026-11-19T05:50:00.744005Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:50:01.592254+00:00",
+      "logTimestamp": "2026-11-19T05:50:01.592321Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T05:55:00.768292+00:00",
+      "logTimestamp": "2026-11-19T05:55:00.768693Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:00:00.899952+00:00",
+      "logTimestamp": "2026-11-19T06:00:00.899891Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:00:03.699705+00:00",
+      "logTimestamp": "2026-11-19T06:00:03.699627Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:00:04.372391+00:00",
+      "logTimestamp": "2026-11-19T06:00:04.372486Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:05:00.535773+00:00",
+      "logTimestamp": "2026-11-19T06:05:00.535910Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:10:00.693190+00:00",
+      "logTimestamp": "2026-11-19T06:10:00.693410Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:10:01.644794+00:00",
+      "logTimestamp": "2026-11-19T06:10:01.645070Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:15:00.776706+00:00",
+      "logTimestamp": "2026-11-19T06:15:00.776798Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:15:01.420276+00:00",
+      "logTimestamp": "2026-11-19T06:15:01.420173Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:20:00.582874+00:00",
+      "logTimestamp": "2026-11-19T06:20:00.582992Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:20:03.367556+00:00",
+      "logTimestamp": "2026-11-19T06:20:03.367640Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:25:00.540139+00:00",
+      "logTimestamp": "2026-11-19T06:25:00.539967Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:30:00.678591+00:00",
+      "logTimestamp": "2026-11-19T06:30:00.678480Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:30:02.175445+00:00",
+      "logTimestamp": "2026-11-19T06:30:02.175398Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:30:03.052640+00:00",
+      "logTimestamp": "2026-11-19T06:30:03.052586Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:35:00.187793+00:00",
+      "logTimestamp": "2026-11-19T06:35:00.187965Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:40:00.371373+00:00",
+      "logTimestamp": "2026-11-19T06:40:00.371233Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:40:01.255380+00:00",
+      "logTimestamp": "2026-11-19T06:40:01.255217Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:45:00.389036+00:00",
+      "logTimestamp": "2026-11-19T06:45:00.389034Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:45:01.058460+00:00",
+      "logTimestamp": "2026-11-19T06:45:01.058414Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:50:00.192150+00:00",
+      "logTimestamp": "2026-11-19T06:50:00.192337Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:50:02.565065+00:00",
+      "logTimestamp": "2026-11-19T06:50:02.565227Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T06:55:00.728515+00:00",
+      "logTimestamp": "2026-11-19T06:55:00.728354Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:00:00.882220+00:00",
+      "logTimestamp": "2026-11-19T07:00:00.882284Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:00:12.110982+00:00",
+      "logTimestamp": "2026-11-19T07:00:12.111019Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:00:12.789558+00:00",
+      "logTimestamp": "2026-11-19T07:00:12.789550Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:05:00.961300+00:00",
+      "logTimestamp": "2026-11-19T07:05:00.961686Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:10:01.094309+00:00",
+      "logTimestamp": "2026-11-19T07:10:01.094194Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:10:02.089668+00:00",
+      "logTimestamp": "2026-11-19T07:10:02.089489Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:15:00.261104+00:00",
+      "logTimestamp": "2026-11-19T07:15:00.261318Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:15:00.920997+00:00",
+      "logTimestamp": "2026-11-19T07:15:00.920969Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:20:01.082396+00:00",
+      "logTimestamp": "2026-11-19T07:20:01.082581Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:20:02.219948+00:00",
+      "logTimestamp": "2026-11-19T07:20:02.220108Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:25:00.379399+00:00",
+      "logTimestamp": "2026-11-19T07:25:00.379304Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:30:00.537161+00:00",
+      "logTimestamp": "2026-11-19T07:30:00.537242Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:30:27.396127+00:00",
+      "logTimestamp": "2026-11-19T07:30:27.396172Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:30:28.099158+00:00",
+      "logTimestamp": "2026-11-19T07:30:28.099159Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:35:00.277828+00:00",
+      "logTimestamp": "2026-11-19T07:35:00.278069Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:40:00.437526+00:00",
+      "logTimestamp": "2026-11-19T07:40:00.437447Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:40:03.758392+00:00",
+      "logTimestamp": "2026-11-19T07:40:03.758281Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:45:00.892065+00:00",
+      "logTimestamp": "2026-11-19T07:45:00.892178Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:45:01.592303+00:00",
+      "logTimestamp": "2026-11-19T07:45:01.592400Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:50:00.757845+00:00",
+      "logTimestamp": "2026-11-19T07:50:00.758107Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:50:14.500966+00:00",
+      "logTimestamp": "2026-11-19T07:50:14.501210Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T07:55:00.664210+00:00",
+      "logTimestamp": "2026-11-19T07:55:00.664119Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:00:00.836996+00:00",
+      "logTimestamp": "2026-11-19T08:00:00.837232Z"
+    },
+    {
+      "delivered": 1,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:00:55.208295+00:00",
+      "logTimestamp": "2026-11-19T08:00:55.208312Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:00:55.877198+00:00",
+      "logTimestamp": "2026-11-19T08:00:55.877290Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:05:01.043124+00:00",
+      "logTimestamp": "2026-11-19T08:05:01.043404Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:10:00.196179+00:00",
+      "logTimestamp": "2026-11-19T08:10:00.196122Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:10:01.327880+00:00",
+      "logTimestamp": "2026-11-19T08:10:01.327910Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:15:00.483203+00:00",
+      "logTimestamp": "2026-11-19T08:15:00.483363Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:15:01.185127+00:00",
+      "logTimestamp": "2026-11-19T08:15:01.185217Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:20:00.350076+00:00",
+      "logTimestamp": "2026-11-19T08:20:00.350348Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:20:01.236430+00:00",
+      "logTimestamp": "2026-11-19T08:20:01.236700Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:25:00.383207+00:00",
+      "logTimestamp": "2026-11-19T08:25:00.383183Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:30:00.543867+00:00",
+      "logTimestamp": "2026-11-19T08:30:00.544010Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:30:02.381471+00:00",
+      "logTimestamp": "2026-11-19T08:30:02.381576Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:30:03.041464+00:00",
+      "logTimestamp": "2026-11-19T08:30:03.041595Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:35:00.184591+00:00",
+      "logTimestamp": "2026-11-19T08:35:00.184493Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:40:00.341503+00:00",
+      "logTimestamp": "2026-11-19T08:40:00.341456Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:40:05.292085+00:00",
+      "logTimestamp": "2026-11-19T08:40:05.292042Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:45:00.466393+00:00",
+      "logTimestamp": "2026-11-19T08:45:00.466654Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:45:01.141574+00:00",
+      "logTimestamp": "2026-11-19T08:45:01.141717Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:50:00.289841+00:00",
+      "logTimestamp": "2026-11-19T08:50:00.289709Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:50:01.858096+00:00",
+      "logTimestamp": "2026-11-19T08:50:01.858019Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T08:55:00.994147+00:00",
+      "logTimestamp": "2026-11-19T08:55:00.994224Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:00:00.181772+00:00",
+      "logTimestamp": "2026-11-19T09:00:00.181991Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:00:01.148063+00:00",
+      "logTimestamp": "2026-11-19T09:00:01.148224Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:00:01.786816+00:00",
+      "logTimestamp": "2026-11-19T09:00:01.787017Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:05:00.948471+00:00",
+      "logTimestamp": "2026-11-19T09:05:00.948283Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:10:01.080936+00:00",
+      "logTimestamp": "2026-11-19T09:10:01.081010Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:10:21.441304+00:00",
+      "logTimestamp": "2026-11-19T09:10:21.441352Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:15:00.579622+00:00",
+      "logTimestamp": "2026-11-19T09:15:00.579901Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:15:01.246598+00:00",
+      "logTimestamp": "2026-11-19T09:15:01.246799Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:20:00.380155+00:00",
+      "logTimestamp": "2026-11-19T09:20:00.380077Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:20:10.125539+00:00",
+      "logTimestamp": "2026-11-19T09:20:10.125401Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:25:00.288338+00:00",
+      "logTimestamp": "2026-11-19T09:25:00.288364Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:30:00.449153+00:00",
+      "logTimestamp": "2026-11-19T09:30:00.449522Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:30:02.593838+00:00",
+      "logTimestamp": "2026-11-19T09:30:02.594065Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:30:03.309918+00:00",
+      "logTimestamp": "2026-11-19T09:30:03.310111Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:35:00.467503+00:00",
+      "logTimestamp": "2026-11-19T09:35:00.467407Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:40:00.629849+00:00",
+      "logTimestamp": "2026-11-19T09:40:00.629960Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:40:01.564593+00:00",
+      "logTimestamp": "2026-11-19T09:40:01.564591Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:45:00.745369+00:00",
+      "logTimestamp": "2026-11-19T09:45:00.745646Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:45:01.366674+00:00",
+      "logTimestamp": "2026-11-19T09:45:01.366943Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:50:00.495434+00:00",
+      "logTimestamp": "2026-11-19T09:50:00.495366Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:50:01.651077+00:00",
+      "logTimestamp": "2026-11-19T09:50:01.650998Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T09:55:00.785845+00:00",
+      "logTimestamp": "2026-11-19T09:55:00.785957Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:00:00.976179+00:00",
+      "logTimestamp": "2026-11-19T10:00:00.976478Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:00:07.155219+00:00",
+      "logTimestamp": "2026-11-19T10:00:07.155511Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:00:07.855592+00:00",
+      "logTimestamp": "2026-11-19T10:00:07.855865Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:05:00.986620+00:00",
+      "logTimestamp": "2026-11-19T10:05:00.986554Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:10:00.175162+00:00",
+      "logTimestamp": "2026-11-19T10:10:00.175286Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:10:01.370229+00:00",
+      "logTimestamp": "2026-11-19T10:10:01.370310Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:15:00.537457+00:00",
+      "logTimestamp": "2026-11-19T10:15:00.537812Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:15:01.177897+00:00",
+      "logTimestamp": "2026-11-19T10:15:01.178302Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:20:00.357288+00:00",
+      "logTimestamp": "2026-11-19T10:20:00.357255Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:20:01.499264+00:00",
+      "logTimestamp": "2026-11-19T10:20:01.499235Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:25:00.665308+00:00",
+      "logTimestamp": "2026-11-19T10:25:00.665428Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:30:00.833940+00:00",
+      "logTimestamp": "2026-11-19T10:30:00.834235Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:30:02.101481+00:00",
+      "logTimestamp": "2026-11-19T10:30:02.101804Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:30:02.805168+00:00",
+      "logTimestamp": "2026-11-19T10:30:02.805472Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:35:00.972899+00:00",
+      "logTimestamp": "2026-11-19T10:35:00.972906Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:40:01.129509+00:00",
+      "logTimestamp": "2026-11-19T10:40:01.129651Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:41:33.185885+00:00",
+      "logTimestamp": "2026-11-19T10:41:33.185980Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:45:00.355508+00:00",
+      "logTimestamp": "2026-11-19T10:45:00.355323Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:45:01.106644+00:00",
+      "logTimestamp": "2026-11-19T10:45:01.106430Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:50:00.271534+00:00",
+      "logTimestamp": "2026-11-19T10:50:00.271505Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:50:06.562637+00:00",
+      "logTimestamp": "2026-11-19T10:50:06.562595Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T10:55:00.732679+00:00",
+      "logTimestamp": "2026-11-19T10:55:00.732981Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:00:00.880990+00:00",
+      "logTimestamp": "2026-11-19T11:00:00.880812Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:00:02.046509+00:00",
+      "logTimestamp": "2026-11-19T11:00:02.046339Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:00:02.761326+00:00",
+      "logTimestamp": "2026-11-19T11:00:02.761152Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:05:00.929535+00:00",
+      "logTimestamp": "2026-11-19T11:05:00.929701Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:10:01.081840+00:00",
+      "logTimestamp": "2026-11-19T11:10:01.082026Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:11:23.732534+00:00",
+      "logTimestamp": "2026-11-19T11:11:23.732643Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:15:00.879493+00:00",
+      "logTimestamp": "2026-11-19T11:15:00.879383Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:15:01.586799+00:00",
+      "logTimestamp": "2026-11-19T11:15:01.586636Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:20:00.757842+00:00",
+      "logTimestamp": "2026-11-19T11:20:00.757905Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:20:01.758187+00:00",
+      "logTimestamp": "2026-11-19T11:20:01.758199Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:25:00.892553+00:00",
+      "logTimestamp": "2026-11-19T11:25:00.892768Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:30:01.085658+00:00",
+      "logTimestamp": "2026-11-19T11:30:01.085526Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:30:14.711172+00:00",
+      "logTimestamp": "2026-11-19T11:30:14.711068Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:30:15.414825+00:00",
+      "logTimestamp": "2026-11-19T11:30:15.414693Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:35:00.574999+00:00",
+      "logTimestamp": "2026-11-19T11:35:00.575061Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:40:00.732764+00:00",
+      "logTimestamp": "2026-11-19T11:40:00.733151Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:40:02.991045+00:00",
+      "logTimestamp": "2026-11-19T11:40:02.991259Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:45:00.155763+00:00",
+      "logTimestamp": "2026-11-19T11:45:00.155684Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:45:00.835138+00:00",
+      "logTimestamp": "2026-11-19T11:45:00.835030Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:50:00.983926+00:00",
+      "logTimestamp": "2026-11-19T11:50:00.984007Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:50:01.969224+00:00",
+      "logTimestamp": "2026-11-19T11:50:01.969280Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T11:55:01.133563+00:00",
+      "logTimestamp": "2026-11-19T11:55:01.133781Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:00:00.281473+00:00",
+      "logTimestamp": "2026-11-19T12:00:00.281375Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:00:01.297461+00:00",
+      "logTimestamp": "2026-11-19T12:00:01.297337Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:00:01.993752+00:00",
+      "logTimestamp": "2026-11-19T12:00:01.993684Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:05:00.158079+00:00",
+      "logTimestamp": "2026-11-19T12:05:00.158202Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:10:00.286963+00:00",
+      "logTimestamp": "2026-11-19T12:10:00.287246Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:10:01.287065+00:00",
+      "logTimestamp": "2026-11-19T12:10:01.287359Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:15:00.455200+00:00",
+      "logTimestamp": "2026-11-19T12:15:00.455375Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:15:01.137818+00:00",
+      "logTimestamp": "2026-11-19T12:15:01.137745Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:20:00.280885+00:00",
+      "logTimestamp": "2026-11-19T12:20:00.281045Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:20:01.827790+00:00",
+      "logTimestamp": "2026-11-19T12:20:01.827985Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:25:00.983403+00:00",
+      "logTimestamp": "2026-11-19T12:25:00.983203Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:30:01.143405+00:00",
+      "logTimestamp": "2026-11-19T12:30:01.143354Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:30:16.930995+00:00",
+      "logTimestamp": "2026-11-19T12:30:16.930984Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:30:17.598254+00:00",
+      "logTimestamp": "2026-11-19T12:30:17.598181Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:35:00.760876+00:00",
+      "logTimestamp": "2026-11-19T12:35:00.761013Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:40:00.891155+00:00",
+      "logTimestamp": "2026-11-19T12:40:00.891004Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:40:07.629093+00:00",
+      "logTimestamp": "2026-11-19T12:40:07.628918Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:45:00.781760+00:00",
+      "logTimestamp": "2026-11-19T12:45:00.781828Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:45:01.427091+00:00",
+      "logTimestamp": "2026-11-19T12:45:01.427056Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:50:00.580245+00:00",
+      "logTimestamp": "2026-11-19T12:50:00.580418Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:50:01.505585+00:00",
+      "logTimestamp": "2026-11-19T12:50:01.505732Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T12:55:00.687211+00:00",
+      "logTimestamp": "2026-11-19T12:55:00.686965Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:00:00.879520+00:00",
+      "logTimestamp": "2026-11-19T13:00:00.879531Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:00:01.980421+00:00",
+      "logTimestamp": "2026-11-19T13:00:01.980444Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:00:02.708374+00:00",
+      "logTimestamp": "2026-11-19T13:00:02.708398Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:05:00.867806+00:00",
+      "logTimestamp": "2026-11-19T13:05:00.868039Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:10:00.999135+00:00",
+      "logTimestamp": "2026-11-19T13:10:00.999062Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:10:02.354985+00:00",
+      "logTimestamp": "2026-11-19T13:10:02.354893Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:15:00.491790+00:00",
+      "logTimestamp": "2026-11-19T13:15:00.492083Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:15:01.202107+00:00",
+      "logTimestamp": "2026-11-19T13:15:01.202146Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:20:00.375972+00:00",
+      "logTimestamp": "2026-11-19T13:20:00.376233Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:20:01.679301+00:00",
+      "logTimestamp": "2026-11-19T13:20:01.679528Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:25:00.845739+00:00",
+      "logTimestamp": "2026-11-19T13:25:00.845767Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:30:00.983920+00:00",
+      "logTimestamp": "2026-11-19T13:30:00.983997Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:30:02.952510+00:00",
+      "logTimestamp": "2026-11-19T13:30:02.952589Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:30:03.645402+00:00",
+      "logTimestamp": "2026-11-19T13:30:03.645459Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:35:00.778952+00:00",
+      "logTimestamp": "2026-11-19T13:35:00.779208Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:40:00.944564+00:00",
+      "logTimestamp": "2026-11-19T13:40:00.944503Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:41:14.385148+00:00",
+      "logTimestamp": "2026-11-19T13:41:14.385007Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:45:00.549374+00:00",
+      "logTimestamp": "2026-11-19T13:45:00.549501Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:45:01.225734+00:00",
+      "logTimestamp": "2026-11-19T13:45:01.225874Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:50:00.383305+00:00",
+      "logTimestamp": "2026-11-19T13:50:00.383616Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:50:01.330473+00:00",
+      "logTimestamp": "2026-11-19T13:50:01.330751Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T13:55:00.483414+00:00",
+      "logTimestamp": "2026-11-19T13:55:00.483390Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:00:00.637156+00:00",
+      "logTimestamp": "2026-11-19T14:00:00.637257Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:00:01.998222+00:00",
+      "logTimestamp": "2026-11-19T14:00:01.998333Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:00:02.712979+00:00",
+      "logTimestamp": "2026-11-19T14:00:02.713095Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:05:00.875813+00:00",
+      "logTimestamp": "2026-11-19T14:05:00.875624Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:10:01.037095+00:00",
+      "logTimestamp": "2026-11-19T14:10:01.037273Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:10:02.032644+00:00",
+      "logTimestamp": "2026-11-19T14:10:02.032632Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:15:00.183243+00:00",
+      "logTimestamp": "2026-11-19T14:15:00.183419Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:15:00.893491+00:00",
+      "logTimestamp": "2026-11-19T14:15:00.893613Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:20:01.054508+00:00",
+      "logTimestamp": "2026-11-19T14:20:01.054355Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:21:10.237944+00:00",
+      "logTimestamp": "2026-11-19T14:21:10.238281Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:25:00.383949+00:00",
+      "logTimestamp": "2026-11-19T14:25:00.384002Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:30:00.544027+00:00",
+      "logTimestamp": "2026-11-19T14:30:00.544248Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:30:01.714919+00:00",
+      "logTimestamp": "2026-11-19T14:30:01.715156Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:30:02.424612+00:00",
+      "logTimestamp": "2026-11-19T14:30:02.424868Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:35:00.584209+00:00",
+      "logTimestamp": "2026-11-19T14:35:00.584153Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:40:00.743286+00:00",
+      "logTimestamp": "2026-11-19T14:40:00.743343Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:40:59.620737+00:00",
+      "logTimestamp": "2026-11-19T14:40:59.620750Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:45:00.779656+00:00",
+      "logTimestamp": "2026-11-19T14:45:00.779869Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:45:01.713749+00:00",
+      "logTimestamp": "2026-11-19T14:45:01.713998Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:50:00.878159+00:00",
+      "logTimestamp": "2026-11-19T14:50:00.878038Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:50:03.391374+00:00",
+      "logTimestamp": "2026-11-19T14:50:03.391236Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T14:55:00.556732+00:00",
+      "logTimestamp": "2026-11-19T14:55:00.556860Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:00:00.685604+00:00",
+      "logTimestamp": "2026-11-19T15:00:00.685849Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:00:01.775205+00:00",
+      "logTimestamp": "2026-11-19T15:00:01.775430Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:00:02.501312+00:00",
+      "logTimestamp": "2026-11-19T15:00:02.501541Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:05:00.667674+00:00",
+      "logTimestamp": "2026-11-19T15:05:00.667583Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:10:00.827700+00:00",
+      "logTimestamp": "2026-11-19T15:10:00.827775Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:10:06.508776+00:00",
+      "logTimestamp": "2026-11-19T15:10:06.508880Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:15:00.674260+00:00",
+      "logTimestamp": "2026-11-19T15:15:00.674499Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:15:01.367732+00:00",
+      "logTimestamp": "2026-11-19T15:15:01.368018Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:20:00.498212+00:00",
+      "logTimestamp": "2026-11-19T15:20:00.498132Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:20:01.938300+00:00",
+      "logTimestamp": "2026-11-19T15:20:01.938247Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:25:01.084245+00:00",
+      "logTimestamp": "2026-11-19T15:25:01.084330Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:30:00.247945+00:00",
+      "logTimestamp": "2026-11-19T15:30:00.248263Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:30:18.455435+00:00",
+      "logTimestamp": "2026-11-19T15:30:18.455732Z"
+    },
+    {
+      "delivered": 1,
+      "kind": "job_result",
+      "job": "briefing",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:30:20.410401+00:00",
+      "logTimestamp": "2026-11-19T15:30:20.410669Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:30:21.340028+00:00",
+      "logTimestamp": "2026-11-19T15:30:21.340323Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:35:00.481092+00:00",
+      "logTimestamp": "2026-11-19T15:35:00.481064Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:40:00.637661+00:00",
+      "logTimestamp": "2026-11-19T15:40:00.637787Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:40:04.911153+00:00",
+      "logTimestamp": "2026-11-19T15:40:04.911285Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:45:01.078034+00:00",
+      "logTimestamp": "2026-11-19T15:45:01.077808Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:45:01.784476+00:00",
+      "logTimestamp": "2026-11-19T15:45:01.784259Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:50:00.952800+00:00",
+      "logTimestamp": "2026-11-19T15:50:00.952743Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:50:22.391464+00:00",
+      "logTimestamp": "2026-11-19T15:50:22.391427Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T15:55:00.560973+00:00",
+      "logTimestamp": "2026-11-19T15:55:00.561483Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:00:00.698702+00:00",
+      "logTimestamp": "2026-11-19T16:00:00.698508Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:00:03.287130+00:00",
+      "logTimestamp": "2026-11-19T16:00:03.286961Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:00:03.991295+00:00",
+      "logTimestamp": "2026-11-19T16:00:03.991105Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:05:00.160035+00:00",
+      "logTimestamp": "2026-11-19T16:05:00.160152Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:10:00.293282+00:00",
+      "logTimestamp": "2026-11-19T16:10:00.293492Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:10:01.730373+00:00",
+      "logTimestamp": "2026-11-19T16:10:01.730577Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:15:00.881464+00:00",
+      "logTimestamp": "2026-11-19T16:15:00.881318Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:15:01.590387+00:00",
+      "logTimestamp": "2026-11-19T16:15:01.590202Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:20:00.760998+00:00",
+      "logTimestamp": "2026-11-19T16:20:00.761007Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:20:03.413312+00:00",
+      "logTimestamp": "2026-11-19T16:20:03.413300Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:25:00.581454+00:00",
+      "logTimestamp": "2026-11-19T16:25:00.581659Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:30:00.739572+00:00",
+      "logTimestamp": "2026-11-19T16:30:00.739399Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:30:01.984061+00:00",
+      "logTimestamp": "2026-11-19T16:30:01.983898Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:30:02.672569+00:00",
+      "logTimestamp": "2026-11-19T16:30:02.672392Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:35:00.835541+00:00",
+      "logTimestamp": "2026-11-19T16:35:00.835586Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:40:00.980404+00:00",
+      "logTimestamp": "2026-11-19T16:40:00.980614Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:40:01.981964+00:00",
+      "logTimestamp": "2026-11-19T16:40:01.982159Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:45:00.162828+00:00",
+      "logTimestamp": "2026-11-19T16:45:00.162715Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:45:01.090339+00:00",
+      "logTimestamp": "2026-11-19T16:45:01.090183Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:50:00.289279+00:00",
+      "logTimestamp": "2026-11-19T16:50:00.289525Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:50:01.541099+00:00",
+      "logTimestamp": "2026-11-19T16:50:01.541168Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T16:55:00.682999+00:00",
+      "logTimestamp": "2026-11-19T16:55:00.683168Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:00:00.843571+00:00",
+      "logTimestamp": "2026-11-19T17:00:00.843512Z"
+    },
+    {
+      "delivered": 1,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:00:07.440024+00:00",
+      "logTimestamp": "2026-11-19T17:00:07.439940Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:00:08.159330+00:00",
+      "logTimestamp": "2026-11-19T17:00:08.159197Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:05:00.293715+00:00",
+      "logTimestamp": "2026-11-19T17:05:00.293808Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:10:00.488012+00:00",
+      "logTimestamp": "2026-11-19T17:10:00.488284Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:10:03.090831+00:00",
+      "logTimestamp": "2026-11-19T17:10:03.091088Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:15:00.260352+00:00",
+      "logTimestamp": "2026-11-19T17:15:00.260292Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:15:00.915722+00:00",
+      "logTimestamp": "2026-11-19T17:15:00.915603Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:20:01.075453+00:00",
+      "logTimestamp": "2026-11-19T17:20:01.075530Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:20:04.341847+00:00",
+      "logTimestamp": "2026-11-19T17:20:04.341951Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:25:00.480244+00:00",
+      "logTimestamp": "2026-11-19T17:25:00.480525Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:30:00.645629+00:00",
+      "logTimestamp": "2026-11-19T17:30:00.645589Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:30:02.103071+00:00",
+      "logTimestamp": "2026-11-19T17:30:02.103034Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:30:02.823874+00:00",
+      "logTimestamp": "2026-11-19T17:30:02.823817Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:35:00.981322+00:00",
+      "logTimestamp": "2026-11-19T17:35:00.981498Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:40:01.142647+00:00",
+      "logTimestamp": "2026-11-19T17:40:01.142402Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:40:02.216777+00:00",
+      "logTimestamp": "2026-11-19T17:40:02.216552Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:45:00.394977+00:00",
+      "logTimestamp": "2026-11-19T17:45:00.394973Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:45:01.130703+00:00",
+      "logTimestamp": "2026-11-19T17:45:01.130642Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:50:00.299526+00:00",
+      "logTimestamp": "2026-11-19T17:50:00.299662Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:50:01.711325+00:00",
+      "logTimestamp": "2026-11-19T17:50:01.711469Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T17:55:00.875793+00:00",
+      "logTimestamp": "2026-11-19T17:55:00.875602Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:00:01.032242+00:00",
+      "logTimestamp": "2026-11-19T18:00:01.032272Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:00:05.959241+00:00",
+      "logTimestamp": "2026-11-19T18:00:05.959218Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:00:06.604745+00:00",
+      "logTimestamp": "2026-11-19T18:00:06.604739Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:05:00.765396+00:00",
+      "logTimestamp": "2026-11-19T18:05:00.765535Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:10:00.896966+00:00",
+      "logTimestamp": "2026-11-19T18:10:00.896782Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:10:03.617641+00:00",
+      "logTimestamp": "2026-11-19T18:10:03.617517Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:15:00.784412+00:00",
+      "logTimestamp": "2026-11-19T18:15:00.784471Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:15:01.480713+00:00",
+      "logTimestamp": "2026-11-19T18:15:01.480723Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:20:00.646523+00:00",
+      "logTimestamp": "2026-11-19T18:20:00.646718Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:20:01.545776+00:00",
+      "logTimestamp": "2026-11-19T18:20:01.545996Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:25:00.686865+00:00",
+      "logTimestamp": "2026-11-19T18:25:00.686665Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:30:00.874234+00:00",
+      "logTimestamp": "2026-11-19T18:30:00.874295Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:30:02.215968+00:00",
+      "logTimestamp": "2026-11-19T18:30:02.216005Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:30:02.889285+00:00",
+      "logTimestamp": "2026-11-19T18:30:02.889315Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:35:01.051039+00:00",
+      "logTimestamp": "2026-11-19T18:35:01.051272Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:40:00.183562+00:00",
+      "logTimestamp": "2026-11-19T18:40:00.183453Z"
+    },
+    {
+      "delivered": 1,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:40:03.325265+00:00",
+      "logTimestamp": "2026-11-19T18:40:03.325153Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:45:00.488028+00:00",
+      "logTimestamp": "2026-11-19T18:45:00.488592Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:45:01.228702+00:00",
+      "logTimestamp": "2026-11-19T18:45:01.228743Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:50:00.379824+00:00",
+      "logTimestamp": "2026-11-19T18:50:00.380187Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:50:01.300138+00:00",
+      "logTimestamp": "2026-11-19T18:50:01.300384Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T18:55:00.465826+00:00",
+      "logTimestamp": "2026-11-19T18:55:00.465775Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:00:00.595629+00:00",
+      "logTimestamp": "2026-11-19T19:00:00.595755Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:00:02.646224+00:00",
+      "logTimestamp": "2026-11-19T19:00:02.646294Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:00:03.339322+00:00",
+      "logTimestamp": "2026-11-19T19:00:03.339446Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:05:00.479232+00:00",
+      "logTimestamp": "2026-11-19T19:05:00.479526Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:10:00.639034+00:00",
+      "logTimestamp": "2026-11-19T19:10:00.638974Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:10:06.479609+00:00",
+      "logTimestamp": "2026-11-19T19:10:06.479530Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:15:00.640556+00:00",
+      "logTimestamp": "2026-11-19T19:15:00.640667Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:15:01.269624+00:00",
+      "logTimestamp": "2026-11-19T19:15:01.269703Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:20:00.434005+00:00",
+      "logTimestamp": "2026-11-19T19:20:00.434309Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:20:01.893043+00:00",
+      "logTimestamp": "2026-11-19T19:20:01.893334Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:25:01.072084+00:00",
+      "logTimestamp": "2026-11-19T19:25:01.072014Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:30:00.233122+00:00",
+      "logTimestamp": "2026-11-19T19:30:00.233277Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:30:03.609467+00:00",
+      "logTimestamp": "2026-11-19T19:30:03.609623Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:30:04.303523+00:00",
+      "logTimestamp": "2026-11-19T19:30:04.303631Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:35:00.498596+00:00",
+      "logTimestamp": "2026-11-19T19:35:00.498633Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:40:00.685024+00:00",
+      "logTimestamp": "2026-11-19T19:40:00.684958Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:40:01.599775+00:00",
+      "logTimestamp": "2026-11-19T19:40:01.599740Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:45:00.763642+00:00",
+      "logTimestamp": "2026-11-19T19:45:00.763752Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:45:01.434799+00:00",
+      "logTimestamp": "2026-11-19T19:45:01.434934Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:50:00.578343+00:00",
+      "logTimestamp": "2026-11-19T19:50:00.578156Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:50:01.907367+00:00",
+      "logTimestamp": "2026-11-19T19:50:01.907154Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T19:55:01.072776+00:00",
+      "logTimestamp": "2026-11-19T19:55:01.072740Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:00:00.231005+00:00",
+      "logTimestamp": "2026-11-19T20:00:00.231169Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:00:01.248617+00:00",
+      "logTimestamp": "2026-11-19T20:00:01.248740Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:00:01.908764+00:00",
+      "logTimestamp": "2026-11-19T20:00:01.908951Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:05:01.070621+00:00",
+      "logTimestamp": "2026-11-19T20:05:01.070381Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:10:00.239146+00:00",
+      "logTimestamp": "2026-11-19T20:10:00.239262Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:10:01.313443+00:00",
+      "logTimestamp": "2026-11-19T20:10:01.313433Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:15:00.473956+00:00",
+      "logTimestamp": "2026-11-19T20:15:00.474055Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:15:01.177188+00:00",
+      "logTimestamp": "2026-11-19T20:15:01.177347Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:20:00.341597+00:00",
+      "logTimestamp": "2026-11-19T20:20:00.341481Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:20:01.386739+00:00",
+      "logTimestamp": "2026-11-19T20:20:01.386580Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:25:00.549955+00:00",
+      "logTimestamp": "2026-11-19T20:25:00.550035Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:30:00.678397+00:00",
+      "logTimestamp": "2026-11-19T20:30:00.679309Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:30:02.021419+00:00",
+      "logTimestamp": "2026-11-19T20:30:02.021667Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:30:02.680709+00:00",
+      "logTimestamp": "2026-11-19T20:30:02.680925Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:35:00.845601+00:00",
+      "logTimestamp": "2026-11-19T20:35:00.845525Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:40:00.977453+00:00",
+      "logTimestamp": "2026-11-19T20:40:00.977521Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:40:02.498605+00:00",
+      "logTimestamp": "2026-11-19T20:40:02.498633Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:45:00.665897+00:00",
+      "logTimestamp": "2026-11-19T20:45:00.666169Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:45:01.546569+00:00",
+      "logTimestamp": "2026-11-19T20:45:01.546847Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:50:00.686224+00:00",
+      "logTimestamp": "2026-11-19T20:50:00.686097Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:50:01.630682+00:00",
+      "logTimestamp": "2026-11-19T20:50:01.630628Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T20:55:00.783386+00:00",
+      "logTimestamp": "2026-11-19T20:55:00.783561Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:00:00.942420+00:00",
+      "logTimestamp": "2026-11-19T21:00:00.942702Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:00:02.205347+00:00",
+      "logTimestamp": "2026-11-19T21:00:02.205601Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:00:02.917150+00:00",
+      "logTimestamp": "2026-11-19T21:00:02.917380Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:05:01.086875+00:00",
+      "logTimestamp": "2026-11-19T21:05:01.086796Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:10:00.248469+00:00",
+      "logTimestamp": "2026-11-19T21:10:00.248598Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:10:06.829578+00:00",
+      "logTimestamp": "2026-11-19T21:10:06.829682Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:15:00.979632+00:00",
+      "logTimestamp": "2026-11-19T21:15:00.979379Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:15:01.687482+00:00",
+      "logTimestamp": "2026-11-19T21:15:01.687422Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:20:00.853175+00:00",
+      "logTimestamp": "2026-11-19T21:20:00.853146Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:20:02.895323+00:00",
+      "logTimestamp": "2026-11-19T21:20:02.895277Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:25:01.062243+00:00",
+      "logTimestamp": "2026-11-19T21:25:01.062362Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:30:00.229801+00:00",
+      "logTimestamp": "2026-11-19T21:30:00.229649Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:30:02.373238+00:00",
+      "logTimestamp": "2026-11-19T21:30:02.373047Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:30:03.076094+00:00",
+      "logTimestamp": "2026-11-19T21:30:03.075887Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:35:00.243590+00:00",
+      "logTimestamp": "2026-11-19T21:35:00.243646Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:40:00.384089+00:00",
+      "logTimestamp": "2026-11-19T21:40:00.384328Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:40:01.831106+00:00",
+      "logTimestamp": "2026-11-19T21:40:01.831348Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:45:00.979365+00:00",
+      "logTimestamp": "2026-11-19T21:45:00.979234Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:45:01.709729+00:00",
+      "logTimestamp": "2026-11-19T21:45:01.709587Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:50:00.880256+00:00",
+      "logTimestamp": "2026-11-19T21:50:00.880287Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:50:01.844299+00:00",
+      "logTimestamp": "2026-11-19T21:50:01.844341Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T21:55:00.981050+00:00",
+      "logTimestamp": "2026-11-19T21:55:00.981254Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:00:01.141399+00:00",
+      "logTimestamp": "2026-11-19T22:00:01.141309Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:00:03.326353+00:00",
+      "logTimestamp": "2026-11-19T22:00:03.326219Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:00:04.193302+00:00",
+      "logTimestamp": "2026-11-19T22:00:04.193154Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:05:00.355837+00:00",
+      "logTimestamp": "2026-11-19T22:05:00.355953Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:10:00.486258+00:00",
+      "logTimestamp": "2026-11-19T22:10:00.486487Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:10:01.511422+00:00",
+      "logTimestamp": "2026-11-19T22:10:01.511659Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:15:00.679524+00:00",
+      "logTimestamp": "2026-11-19T22:15:00.680729Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:15:01.372428+00:00",
+      "logTimestamp": "2026-11-19T22:15:01.372296Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:20:00.534589+00:00",
+      "logTimestamp": "2026-11-19T22:20:00.534696Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:21:07.750674+00:00",
+      "logTimestamp": "2026-11-19T22:21:07.750705Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:25:00.886181+00:00",
+      "logTimestamp": "2026-11-19T22:25:00.886451Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:30:01.072857+00:00",
+      "logTimestamp": "2026-11-19T22:30:01.072725Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:30:41.561361+00:00",
+      "logTimestamp": "2026-11-19T22:30:41.561306Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:30:42.194767+00:00",
+      "logTimestamp": "2026-11-19T22:30:42.194618Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:35:00.371036+00:00",
+      "logTimestamp": "2026-11-19T22:35:00.371138Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:40:00.498730+00:00",
+      "logTimestamp": "2026-11-19T22:40:00.499031Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:40:05.568852+00:00",
+      "logTimestamp": "2026-11-19T22:40:05.569179Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:45:00.730309+00:00",
+      "logTimestamp": "2026-11-19T22:45:00.730396Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:45:01.610345+00:00",
+      "logTimestamp": "2026-11-19T22:45:01.610267Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:50:00.769118+00:00",
+      "logTimestamp": "2026-11-19T22:50:00.769268Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:50:01.777962+00:00",
+      "logTimestamp": "2026-11-19T22:50:01.778110Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T22:55:00.942475+00:00",
+      "logTimestamp": "2026-11-19T22:55:00.942756Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:00:01.082562+00:00",
+      "logTimestamp": "2026-11-19T23:00:01.082501Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:00:02.123259+00:00",
+      "logTimestamp": "2026-11-19T23:00:02.123203Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:00:02.823488+00:00",
+      "logTimestamp": "2026-11-19T23:00:02.823432Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:05:00.980305+00:00",
+      "logTimestamp": "2026-11-19T23:05:00.980457Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:10:01.145555+00:00",
+      "logTimestamp": "2026-11-19T23:10:01.145339Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:10:02.200766+00:00",
+      "logTimestamp": "2026-11-19T23:10:02.200539Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:15:00.392493+00:00",
+      "logTimestamp": "2026-11-19T23:15:00.392483Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:15:01.129603+00:00",
+      "logTimestamp": "2026-11-19T23:15:01.129600Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:20:00.285744+00:00",
+      "logTimestamp": "2026-11-19T23:20:00.285977Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:20:02.166138+00:00",
+      "logTimestamp": "2026-11-19T23:20:02.166401Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:25:00.347426+00:00",
+      "logTimestamp": "2026-11-19T23:25:00.347284Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:30:00.479926+00:00",
+      "logTimestamp": "2026-11-19T23:30:00.479972Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:30:01.705554+00:00",
+      "logTimestamp": "2026-11-19T23:30:01.705581Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:30:02.594190+00:00",
+      "logTimestamp": "2026-11-19T23:30:02.594248Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:35:00.768595+00:00",
+      "logTimestamp": "2026-11-19T23:35:00.768920Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:40:00.935321+00:00",
+      "logTimestamp": "2026-11-19T23:40:00.935170Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:40:12.300836+00:00",
+      "logTimestamp": "2026-11-19T23:40:12.300712Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:45:00.469630+00:00",
+      "logTimestamp": "2026-11-19T23:45:00.469709Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:45:01.149454+00:00",
+      "logTimestamp": "2026-11-19T23:45:01.149491Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:50:00.287206+00:00",
+      "logTimestamp": "2026-11-19T23:50:00.287418Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:50:01.659890+00:00",
+      "logTimestamp": "2026-11-19T23:50:01.660230Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-19T23:55:00.795314+00:00",
+      "logTimestamp": "2026-11-19T23:55:00.795402Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:00:00.986141+00:00",
+      "logTimestamp": "2026-11-20T00:00:00.986242Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:00:02.627375+00:00",
+      "logTimestamp": "2026-11-20T00:00:02.627657Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:00:03.317171+00:00",
+      "logTimestamp": "2026-11-20T00:00:03.317327Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:05:00.476562+00:00",
+      "logTimestamp": "2026-11-20T00:05:00.476823Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:10:00.634526+00:00",
+      "logTimestamp": "2026-11-20T00:10:00.634493Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:10:07.708171+00:00",
+      "logTimestamp": "2026-11-20T00:10:07.708145Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:15:00.872985+00:00",
+      "logTimestamp": "2026-11-20T00:15:00.873087Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:15:01.592125+00:00",
+      "logTimestamp": "2026-11-20T00:15:01.592215Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:20:00.763581+00:00",
+      "logTimestamp": "2026-11-20T00:20:00.763819Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:20:01.925427+00:00",
+      "logTimestamp": "2026-11-20T00:20:01.925708Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:25:01.086762+00:00",
+      "logTimestamp": "2026-11-20T00:25:01.086694Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:30:00.271626+00:00",
+      "logTimestamp": "2026-11-20T00:30:00.271788Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:30:01.455506+00:00",
+      "logTimestamp": "2026-11-20T00:30:01.455626Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:30:02.177159+00:00",
+      "logTimestamp": "2026-11-20T00:30:02.177241Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:35:00.344187+00:00",
+      "logTimestamp": "2026-11-20T00:35:00.344024Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:40:00.479135+00:00",
+      "logTimestamp": "2026-11-20T00:40:00.479138Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:40:01.483136+00:00",
+      "logTimestamp": "2026-11-20T00:40:01.483102Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:45:00.653113+00:00",
+      "logTimestamp": "2026-11-20T00:45:00.653459Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:45:01.337416+00:00",
+      "logTimestamp": "2026-11-20T00:45:01.337559Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:50:00.480775+00:00",
+      "logTimestamp": "2026-11-20T00:50:00.480637Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:50:01.438929+00:00",
+      "logTimestamp": "2026-11-20T00:50:01.438747Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T00:55:00.577616+00:00",
+      "logTimestamp": "2026-11-20T00:55:00.577749Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:00:00.740205+00:00",
+      "logTimestamp": "2026-11-20T01:00:00.740390Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:00:01.702593+00:00",
+      "logTimestamp": "2026-11-20T01:00:01.702760Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:00:02.405637+00:00",
+      "logTimestamp": "2026-11-20T01:00:02.405778Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:05:00.569788+00:00",
+      "logTimestamp": "2026-11-20T01:05:00.569641Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:10:00.729301+00:00",
+      "logTimestamp": "2026-11-20T01:10:00.729270Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:10:01.806842+00:00",
+      "logTimestamp": "2026-11-20T01:10:01.806883Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:15:00.971820+00:00",
+      "logTimestamp": "2026-11-20T01:15:00.971996Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:15:01.704427+00:00",
+      "logTimestamp": "2026-11-20T01:15:01.704583Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:20:00.866776+00:00",
+      "logTimestamp": "2026-11-20T01:20:00.866654Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:20:02.000869+00:00",
+      "logTimestamp": "2026-11-20T01:20:02.000721Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:25:00.165394+00:00",
+      "logTimestamp": "2026-11-20T01:25:00.165442Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:30:00.341033+00:00",
+      "logTimestamp": "2026-11-20T01:30:00.341461Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:30:01.853327+00:00",
+      "logTimestamp": "2026-11-20T01:30:01.853546Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:30:02.711169+00:00",
+      "logTimestamp": "2026-11-20T01:30:02.711378Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:35:00.878485+00:00",
+      "logTimestamp": "2026-11-20T01:35:00.878370Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:40:01.045785+00:00",
+      "logTimestamp": "2026-11-20T01:40:01.045896Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:40:02.418912+00:00",
+      "logTimestamp": "2026-11-20T01:40:02.419011Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:45:00.581515+00:00",
+      "logTimestamp": "2026-11-20T01:45:00.581746Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:45:01.354583+00:00",
+      "logTimestamp": "2026-11-20T01:45:01.354870Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:50:00.497400+00:00",
+      "logTimestamp": "2026-11-20T01:50:00.497289Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:50:01.391018+00:00",
+      "logTimestamp": "2026-11-20T01:50:01.390928Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T01:55:00.559138+00:00",
+      "logTimestamp": "2026-11-20T01:55:00.559226Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:00:00.691350+00:00",
+      "logTimestamp": "2026-11-20T02:00:00.691549Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:00:01.602777+00:00",
+      "logTimestamp": "2026-11-20T02:00:01.603008Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:00:02.300494+00:00",
+      "logTimestamp": "2026-11-20T02:00:02.300756Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:05:00.467841+00:00",
+      "logTimestamp": "2026-11-20T02:05:00.467812Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:10:00.597636+00:00",
+      "logTimestamp": "2026-11-20T02:10:00.597758Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:10:02.343222+00:00",
+      "logTimestamp": "2026-11-20T02:10:02.343327Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:15:00.479732+00:00",
+      "logTimestamp": "2026-11-20T02:15:00.480025Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:15:01.113454+00:00",
+      "logTimestamp": "2026-11-20T02:15:01.113685Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:20:00.277635+00:00",
+      "logTimestamp": "2026-11-20T02:20:00.277656Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:20:01.288632+00:00",
+      "logTimestamp": "2026-11-20T02:20:01.288576Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:25:00.459298+00:00",
+      "logTimestamp": "2026-11-20T02:25:00.459418Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:30:00.590122+00:00",
+      "logTimestamp": "2026-11-20T02:30:00.590437Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:30:01.691502+00:00",
+      "logTimestamp": "2026-11-20T02:30:01.691779Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:30:02.452501+00:00",
+      "logTimestamp": "2026-11-20T02:30:02.452789Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:35:00.585207+00:00",
+      "logTimestamp": "2026-11-20T02:35:00.585188Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:40:00.780820+00:00",
+      "logTimestamp": "2026-11-20T02:40:00.780931Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:40:01.847414+00:00",
+      "logTimestamp": "2026-11-20T02:40:01.847557Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:45:00.993182+00:00",
+      "logTimestamp": "2026-11-20T02:45:00.992987Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:45:01.669064+00:00",
+      "logTimestamp": "2026-11-20T02:45:01.668860Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:50:00.831544+00:00",
+      "logTimestamp": "2026-11-20T02:50:00.831579Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:50:01.719464+00:00",
+      "logTimestamp": "2026-11-20T02:50:01.719478Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T02:55:00.879648+00:00",
+      "logTimestamp": "2026-11-20T02:55:00.879891Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:00:01.042089+00:00",
+      "logTimestamp": "2026-11-20T03:00:01.041987Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:00:02.170196+00:00",
+      "logTimestamp": "2026-11-20T03:00:02.170052Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:00:02.872557+00:00",
+      "logTimestamp": "2026-11-20T03:00:02.872407Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:05:01.034372+00:00",
+      "logTimestamp": "2026-11-20T03:05:01.034432Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:10:00.187331+00:00",
+      "logTimestamp": "2026-11-20T03:10:00.187544Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:10:11.370268+00:00",
+      "logTimestamp": "2026-11-20T03:10:11.370488Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:15:00.532672+00:00",
+      "logTimestamp": "2026-11-20T03:15:00.532625Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:15:01.202214+00:00",
+      "logTimestamp": "2026-11-20T03:15:01.202111Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:20:00.371387+00:00",
+      "logTimestamp": "2026-11-20T03:20:00.371468Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:20:01.214269+00:00",
+      "logTimestamp": "2026-11-20T03:20:01.214308Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:25:00.377583+00:00",
+      "logTimestamp": "2026-11-20T03:25:00.377815Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:30:00.538831+00:00",
+      "logTimestamp": "2026-11-20T03:30:00.538742Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:30:01.500814+00:00",
+      "logTimestamp": "2026-11-20T03:30:01.500722Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:30:02.312724+00:00",
+      "logTimestamp": "2026-11-20T03:30:02.312615Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:35:00.477872+00:00",
+      "logTimestamp": "2026-11-20T03:35:00.478002Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:40:00.635171+00:00",
+      "logTimestamp": "2026-11-20T03:40:00.635453Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:40:01.645664+00:00",
+      "logTimestamp": "2026-11-20T03:40:01.645923Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:45:00.799235+00:00",
+      "logTimestamp": "2026-11-20T03:45:00.799178Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:45:01.519463+00:00",
+      "logTimestamp": "2026-11-20T03:45:01.519362Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:50:00.684722+00:00",
+      "logTimestamp": "2026-11-20T03:50:00.684744Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:50:01.746545+00:00",
+      "logTimestamp": "2026-11-20T03:50:01.747398Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T03:55:00.887602+00:00",
+      "logTimestamp": "2026-11-20T03:55:00.887913Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:00:01.080438+00:00",
+      "logTimestamp": "2026-11-20T04:00:01.080400Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:00:16.556655+00:00",
+      "logTimestamp": "2026-11-20T04:00:16.556587Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:00:17.194681+00:00",
+      "logTimestamp": "2026-11-20T04:00:17.194595Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:05:00.359156+00:00",
+      "logTimestamp": "2026-11-20T04:05:00.359309Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:10:00.490894+00:00",
+      "logTimestamp": "2026-11-20T04:10:00.491160Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:10:01.715264+00:00",
+      "logTimestamp": "2026-11-20T04:10:01.715576Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:15:00.875418+00:00",
+      "logTimestamp": "2026-11-20T04:15:00.875327Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:15:01.585526+00:00",
+      "logTimestamp": "2026-11-20T04:15:01.585442Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:20:00.748212+00:00",
+      "logTimestamp": "2026-11-20T04:20:00.748343Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:20:02.468246+00:00",
+      "logTimestamp": "2026-11-20T04:20:02.468676Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:25:00.639438+00:00",
+      "logTimestamp": "2026-11-20T04:25:00.639267Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:30:00.782892+00:00",
+      "logTimestamp": "2026-11-20T04:30:00.782834Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:30:01.791841+00:00",
+      "logTimestamp": "2026-11-20T04:30:01.791822Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:30:02.492553+00:00",
+      "logTimestamp": "2026-11-20T04:30:02.492483Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:35:00.656549+00:00",
+      "logTimestamp": "2026-11-20T04:35:00.656698Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:40:00.785801+00:00",
+      "logTimestamp": "2026-11-20T04:40:00.785583Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:40:05.870572+00:00",
+      "logTimestamp": "2026-11-20T04:40:05.870353Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:45:01.034958+00:00",
+      "logTimestamp": "2026-11-20T04:45:01.035050Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:45:01.737633+00:00",
+      "logTimestamp": "2026-11-20T04:45:01.737586Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:50:00.879243+00:00",
+      "logTimestamp": "2026-11-20T04:50:00.879386Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:50:01.970333+00:00",
+      "logTimestamp": "2026-11-20T04:50:01.970491Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T04:55:01.139540+00:00",
+      "logTimestamp": "2026-11-20T04:55:01.139376Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:00:00.280323+00:00",
+      "logTimestamp": "2026-11-20T05:00:00.280337Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:00:01.250193+00:00",
+      "logTimestamp": "2026-11-20T05:00:01.250228Z"
+    },
+    {
+      "delivered": 1,
+      "kind": "job_result",
+      "job": "recap",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:00:17.456285+00:00",
+      "logTimestamp": "2026-11-20T05:00:17.456335Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:00:18.186372+00:00",
+      "logTimestamp": "2026-11-20T05:00:18.186385Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:05:00.354818+00:00",
+      "logTimestamp": "2026-11-20T05:05:00.355138Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:10:00.486457+00:00",
+      "logTimestamp": "2026-11-20T05:10:00.486360Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:10:01.614741+00:00",
+      "logTimestamp": "2026-11-20T05:10:01.614658Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:15:00.781924+00:00",
+      "logTimestamp": "2026-11-20T05:15:00.782012Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:15:01.485846+00:00",
+      "logTimestamp": "2026-11-20T05:15:01.485950Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:20:00.653733+00:00",
+      "logTimestamp": "2026-11-20T05:20:00.654063Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:20:04.703894+00:00",
+      "logTimestamp": "2026-11-20T05:20:04.704173Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:25:00.872504+00:00",
+      "logTimestamp": "2026-11-20T05:25:00.872431Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:30:01.034519+00:00",
+      "logTimestamp": "2026-11-20T05:30:01.034641Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:30:03.754732+00:00",
+      "logTimestamp": "2026-11-20T05:30:03.754860Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:30:04.474549+00:00",
+      "logTimestamp": "2026-11-20T05:30:04.474618Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:35:00.640165+00:00",
+      "logTimestamp": "2026-11-20T05:35:00.639968Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:40:00.784113+00:00",
+      "logTimestamp": "2026-11-20T05:40:00.784111Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:40:01.831403+00:00",
+      "logTimestamp": "2026-11-20T05:40:01.831354Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:45:00.979808+00:00",
+      "logTimestamp": "2026-11-20T05:45:00.979961Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:45:01.657099+00:00",
+      "logTimestamp": "2026-11-20T05:45:01.657222Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:50:00.793763+00:00",
+      "logTimestamp": "2026-11-20T05:50:00.793578Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:50:01.667163+00:00",
+      "logTimestamp": "2026-11-20T05:50:01.666975Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T05:55:00.839822+00:00",
+      "logTimestamp": "2026-11-20T05:55:00.839992Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "heartbeat",
+      "succeeded": true,
+      "timestamp": "2026-11-20T06:00:00.984183+00:00",
+      "logTimestamp": "2026-11-20T06:00:00.984339Z"
+    },
+    {
+      "delivered": 0,
+      "kind": "job_result",
+      "job": "alerts",
+      "succeeded": true,
+      "timestamp": "2026-11-20T06:00:03.769983+00:00",
+      "logTimestamp": "2026-11-20T06:00:03.770105Z"
+    },
+    {
+      "kind": "job_result",
+      "job": "snapshot",
+      "succeeded": true,
+      "timestamp": "2026-11-20T06:00:04.479715+00:00",
+      "logTimestamp": "2026-11-20T06:00:04.479891Z"
+    }
+  ]
+}

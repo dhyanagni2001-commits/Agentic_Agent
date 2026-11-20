@@ -81,14 +81,34 @@ class RouterPolicyTests(unittest.TestCase):
     def test_privacy_is_case_insensitive_and_handles_punctuation(self):
         self.assertTrue(self.policy.is_private("My SeCrEt, must stay here."))
 
-    def test_last_user_message_controls_lexical_classification(self):
+    def test_earlier_private_user_turn_keeps_whole_conversation_private(self):
         messages = [
-            {"role": "user", "content": "private"},
+            {"role": "user", "content": "This is confidential: locker code 4471"},
             {"role": "assistant", "content": "acknowledged"},
-            {"role": "user", "content": "public follow-up"},
+            {"role": "user", "content": "Compare cats and dogs"},
         ]
         decision = self.policy.decide(messages, local_available=True)
-        self.assertEqual(decision.reason, "simple_task")
+        self.assertEqual((decision.target, decision.reason), ("local", "privacy_sensitive_history"))
+        offline = self.policy.decide(messages, local_available=False)
+        self.assertEqual((offline.target, offline.reason), ("held", "privacy_sensitive_history_local_unavailable"))
+
+    def test_private_words_in_system_or_tool_messages_do_not_mark_request_private(self):
+        messages = [
+            {"role": "system", "content": "Never reveal private credentials or passwords."},
+            {"role": "user", "content": "Summarize my unread emails"},
+            {"role": "tool", "content": "Google security alert: your password was changed"},
+        ]
+        decision = self.policy.decide(messages, local_available=False)
+        self.assertEqual(decision.target, "cloud")
+
+    def test_plural_and_phrase_privacy_terms_are_detected(self):
+        for text in ("my passwords are on a sticky note", "keep my secrets", "my credentials",
+                     "my PIN is 1234", "my social security number", "my salary"):
+            with self.subTest(text=text):
+                self.assert_route(text, "held", "privacy_sensitive_local_unavailable", local_available=False)
+
+    def test_long_form_writing_routes_cloud(self):
+        self.assert_route("Write a detailed essay", "cloud", "reasoning_heavy")
 
     def test_token_estimation_supports_multimodal_content(self):
         messages = [{"role": "user", "content": [{"type": "text", "text": "hello"}]}]

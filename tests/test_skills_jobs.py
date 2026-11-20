@@ -6,8 +6,9 @@ import unittest
 from unittest.mock import patch
 
 from jobs.alerts import collect
-from jobs.common import Deduplicator
-from skills.calendar_skill import Event, conflicts, free_gaps, parse_ical
+from jobs.common import Deduplicator, local_date
+from jobs.recap import compose as compose_recap
+from skills.calendar_skill import Event, conflicts, events_on, free_gaps, parse_ical
 from skills.deadline_tracker import parse_deadlines
 from skills.email_skill import ImapReader, parse_message, save_draft
 from skills.weather import current_weather
@@ -49,6 +50,22 @@ END:VCALENDAR"""
         event = parse_ical(data)[0]
         self.assertEqual(event.start.tzname(), "PST")
         self.assertEqual(event.start.hour, 10)
+
+    def test_utc_calendar_event_is_selected_and_displayed_on_pacific_day(self):
+        event = Event(
+            "utc-evening",
+            "Evening meeting",
+            datetime(2026, 11, 18, 3, 30, tzinfo=timezone.utc),
+            datetime(2026, 11, 18, 4, 0, tzinfo=timezone.utc),
+        )
+        selected = events_on([event], date(2026, 11, 17), timezone_name="America/Los_Angeles")
+        self.assertEqual(selected, [event])
+
+        from jobs.briefing import compose
+        briefing = compose(
+            [event], [], [], today=date(2026, 11, 17), timezone_name="America/Los_Angeles"
+        )
+        self.assertIn("19:30–20:00 Evening meeting", briefing)
 
     def test_all_day_event_defaults_to_one_day(self):
         events = parse_ical("""BEGIN:VCALENDAR
@@ -155,6 +172,28 @@ END:VCALENDAR"""
             self.assertTrue(dedup.claim(alerts[0][0], ttl_seconds=60))
             self.assertFalse(dedup.claim(alerts[0][0], ttl_seconds=60))
 
+    def test_local_date_uses_configured_timezone_at_utc_midnight(self):
+        now = datetime(2026, 11, 17, 7, 30, tzinfo=timezone.utc)
+        self.assertEqual(local_date(now=now, timezone_name="America/Los_Angeles"), date(2026, 11, 16))
+
+    def test_recap_groups_utc_journal_entries_by_local_date(self):
+        with tempfile.TemporaryDirectory() as directory:
+            journal = Path(directory) / "journal.jsonl"
+            journal.write_text(
+                '{"timestamp":"2026-11-17T07:30:00+00:00","summary":"Late local activity"}\n'
+                '{"timestamp":"2026-11-17T08:30:00+00:00","summary":"Next local day"}\n',
+                encoding="utf-8",
+            )
+            recap = compose_recap(journal, today=date(2026, 11, 16), timezone_name="America/Los_Angeles")
+            self.assertIn("Late local activity", recap)
+            self.assertNotIn("Next local day", recap)
+
+    def test_deadline_alert_uses_local_date(self):
+        deadlines = parse_deadlines("- Demo | 2026-11-19")
+        now = datetime(2026, 11, 17, 7, 30, tzinfo=timezone.utc)
+        alerts = collect([], [], deadlines, now=now)
+        self.assertIn("Deadline in 3 day(s)", alerts[0][1])
+
     def test_deduplicator_is_atomic_across_threads(self):
         with tempfile.TemporaryDirectory() as directory:
             dedup = Deduplicator(Path(directory) / "dedup.json")
@@ -183,6 +222,29 @@ END:VCALENDAR"""
     def test_weather_rejects_invalid_coordinates_without_network(self):
         with self.assertRaises(ValueError):
             current_weather(100, -118)
+
+    @patch("jobs.runner.ImapReader")
+    @patch("jobs.runner.fetch_ical_cached")
+    def test_scheduled_sources_fail_independently(self, calendar_mock, reader_mock):
+        from jobs.runner import load_sources
+
+        calendar_mock.side_effect = TimeoutError("calendar timeout")
+        reader_mock.return_value.unread.side_effect = TimeoutError("imap timeout")
+        with tempfile.TemporaryDirectory() as directory, patch.dict(
+            "os.environ",
+            {
+                "CALENDAR_ICS_URL": "https://calendar.example/feed.ics",
+                "IMAP_HOST": "imap.example",
+                "IMAP_USERNAME": "test@example.com",
+                "IMAP_PASSWORD": "test-password",
+                "A3_DEADLINES_FILE": str(Path(directory) / "missing.md"),
+            },
+            clear=False,
+        ):
+            events, emails, deadlines, source_errors = load_sources()
+
+        self.assertEqual((events, emails, deadlines), ([], [], []))
+        self.assertEqual(source_errors, ["calendar", "email"])
 
 
 if __name__ == "__main__":

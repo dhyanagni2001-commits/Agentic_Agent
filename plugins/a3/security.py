@@ -45,6 +45,16 @@ def payload_digest(recipient: str, args: Mapping[str, Any]) -> str:
     return hashlib.sha256(stable.encode()).hexdigest()
 
 
+def message_digest(recipient: str, args: Mapping[str, Any]) -> str:
+    """Digest of exactly what will be sent: recipient, subject, and body."""
+    stable = json.dumps(
+        {"recipient": normalize_email(recipient), "subject": str(args.get("subject") or ""), "body": str(args.get("body") or "")},
+        sort_keys=True,
+        separators=(",", ":"),
+    )
+    return hashlib.sha256(stable.encode()).hexdigest()
+
+
 @dataclass(frozen=True)
 class ApprovalResult:
     allowed: bool
@@ -83,6 +93,39 @@ class ApprovalStore:
                 (approval_id, session_id, normalize_email(recipient), payload_digest(recipient, args), "pending", int(time.time())),
             )
         return approval_id
+
+    def register_native(self, recipient: str, args: Mapping[str, Any]) -> str:
+        """Record one pending send that Hermes' native Telegram gate will ask a human about."""
+        approval_id = uuid.uuid4().hex
+        with self._connect() as db:
+            db.execute(
+                "INSERT INTO approvals(id,session_id,recipient,payload_hash,status,requested_at) VALUES(?,?,?,?,?,?)",
+                (approval_id, "hermes-native", normalize_email(recipient), message_digest(recipient, args), "pending", int(time.time())),
+            )
+        return approval_id
+
+    def consume_native(self, recipient: str, args: Mapping[str, Any]) -> ApprovalResult:
+        """Atomically consume the newest unexpired pending record for this exact message.
+
+        The send handler only runs after Hermes' gate was approved by the human, but
+        this check makes sending impossible without a fresh hook decision, enforces
+        the ten-minute window, and makes each approval usable exactly once.
+        """
+        now = int(time.time())
+        digest = message_digest(recipient, args)
+        with self._connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            row = db.execute(
+                "SELECT id FROM approvals WHERE session_id='hermes-native' AND recipient=? AND payload_hash=? "
+                "AND status='pending' AND requested_at>=? ORDER BY requested_at DESC LIMIT 1",
+                (normalize_email(recipient), digest, now - self.ttl_seconds),
+            ).fetchone()
+            if not row:
+                return ApprovalResult(False, "no_fresh_approval")
+            changed = db.execute(
+                "UPDATE approvals SET status='consumed',consumed_at=? WHERE id=? AND status='pending'", (now, row[0])
+            ).rowcount
+            return ApprovalResult(bool(changed), "consumed" if changed else "approval_race_lost")
 
     def approve(self, approval_id: str, approver_id: str, allowed_approvers: Iterable[str]) -> ApprovalResult:
         if str(approver_id) not in {str(item) for item in allowed_approvers}:
@@ -165,12 +208,14 @@ class EmailSendPolicy:
                 "action": "block",
                 "message": "Email sending is available only in Telegram. A draft can be saved instead.",
             }
-        digest = payload_digest(recipient, args)
+        digest = message_digest(recipient, args)
+        approval_id = self.store.register_native(recipient, args)
         return {
             "action": "approve",
-            "rule_key": f"a3-email-{digest}",
+            # A fresh nonce per call means no remembered "allow" can ever match a later send.
+            "rule_key": f"a3-email-{digest[:24]}-{approval_id}",
             "message": (
                 f"Send this email to {recipient}? Approval is bound to the exact recipient, "
-                "subject, and body; deny or timeout blocks the send."
+                "subject, and body, is valid once, and expires in 10 minutes; deny or timeout blocks the send."
             ),
         }

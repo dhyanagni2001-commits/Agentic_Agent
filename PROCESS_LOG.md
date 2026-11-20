@@ -1,52 +1,61 @@
 # Process Log
 
-## AI tools
+## AI Tools Used
 
-- OpenAI Codex coding agent, GPT-5 family, used 2026-11-09 through 2026-11-14.
-- Local Gemma 4 E4B and NVIDIA Nemotron 3.5 Lightning were used only as runtime test models; neither generated repository code.
-- No AI-generated result is accepted as evidence without executable tests or an external trace.
+* OpenAI Codex (GPT 5 family), November 9 to 17, 2026. I used it to write code, tests and docs, and to help me debug.
+* Claude Code (Claude Opus 5.5), November 18 and 19, 2026. I used it to review the live system like a grader would, and to fix what it found.
 
-## Chronological narrative (student review required; 238 words)
+The agent also uses two models at runtime: NVIDIA Nemotron 3.5 Lightning in the cloud and Gemma 4 E4B on my laptop. They did not write any code in this repo.
 
-I began by reading the assignment description, setup recommendations, local Gemma instructions, deployment reference, video instructions, and supplied Hermes scripts. My initial prompt was: “Implement end to end. This is an assignment. Implement all edge cases. Evaluate as professor how they evaluate.” I asked Codex to use the rubric as the implementation contract rather than build only a chat demo.
+## Chronological Narrative
 
-The first implementation pass created a deterministic hybrid router, local health monitor, OpenAI-compatible proxy, and structured logs. Codex scaffolded `router/`; I reviewed the rule order against the rubric and retained the held policy for private work when Ollama is unavailable. The next pass created the email authorization state machine. I specifically verified recipient allowlisting, web/scheduler denial, human identity, payload binding, expiration, and replay prevention.
+I started with the router and the public Hermes endpoint. I connected NVIDIA NIM for the cloud and Gemma through Ollama and Tailscale for local work. Routing was the hardest part. The router had to pick the right model and notice when Ollama was down. It also had to keep private prompts off the cloud and switch back when my laptop came back. I asked Codex to "implement all edge cases". Then I checked every routing path with live requests and the logs.
 
-Codex then drafted the calendar, read-only email, Brave search, deadline tracker, proactive jobs, journal, and snapshot modules. I validated risky boundaries with adversarial tests: three prompt injections, deadline path traversal, malicious snapshot members, duplicate alerts, approval mutation, and every routing branch. The first test run exposed a Python-version compatibility issue with dataclass slots on the system Python; I removed that optional optimization and reran the suite successfully. I then installed the project in Python 3.14, matching the deployment interpreter.
+Next I built the assistant features. These were Gmail reading, approved email sending, the calendar, weather, web search and deadlines. I also built the morning briefing, meeting alerts, the evening recap, heartbeats and snapshots. I set up Cloud Run, Secret Manager, the storage bucket, Telegram and Tailscale myself. Email approval was tricky. One approval had to match one exact message and work only once.
 
-I verified the work with unit/API tests, bytecode compilation, shell syntax checks, live provider requests, and outage recovery through the public endpoint. I authorized the test accounts myself and completed a validated 51-hour run. AI could not accept calendar invitations, perform my human approval click, record the video, or honestly manufacture elapsed-time evidence. I kept those human-only requirements explicit in `evidence/RUNBOOK.md`.
+Most of my debugging time went to outside systems. Calendar events showed on the wrong day because UTC and Pacific time got mixed. Gmail sometimes timed out and blocked other data. Alerts repeated until I added deduplication. I fixed each problem and wrote a test for it. Then I ran the agent for 51 hours straight. I also tested model outages and hostile emails.
 
-## Module attribution
+On November 18 I asked Claude Code to "run end to end... think like prof and evaluate this". It found a shell tool that anyone could reach from chat. It also found a privacy leak in follow up messages. I fixed both before I recorded the video.
 
-- `router/policy.py` and `router/app.py`: hybrid policy and OpenAI-compatible proxy scaffolded by OpenAI Codex; rule ordering, privacy behavior, provider failures, and log fields reviewed by the student.
-- `plugins/a3/__init__.py` and `skills/`: tool registration and skill implementations scaffolded by OpenAI Codex; approval invariants, provider boundaries, path restrictions, and fake-data behavior reviewed by the student.
-- `jobs/runner.py`, `jobs/scheduler.py`, and `jobs/alerts.py`: proactive scheduling scaffolded by OpenAI Codex; run times, deduplication, and recovery behavior reviewed against live logs by the student.
-- `memory/state.py`: snapshot and restore scaffolded by OpenAI Codex; archive containment, SQLite backup, atomic writes, and real restart recall reviewed by the student.
-- `deploy/`: container and Cloud Run Instance scripts scaffolded by OpenAI Codex; Secret Manager use, non-root runtime, GCS mount, Tailscale state, and current CLI behavior reviewed by the student.
+## Module Attribution
 
-Course-provided scripts were consulted for required behavior; this repository's implementations were rewritten rather than copied verbatim.
+* `router/policy.py` and `router/app.py`: Codex wrote the first version of the routing policy and the proxy. I checked the rule order, the held private replies, provider failures and the log fields. Claude Code helped me add privacy checks over the whole conversation and logging of the offered tools.
+* `router/activity.py`: Claude Code wrote this journal for the recap. I checked that it never saves prompt text.
+* `plugins/a3/`: Codex wrote the first version of the tools, the approval hook and the security rules. I checked the approval rules and the fake data. Claude Code helped me make each approval unique and usable only once.
+* `skills/`: Codex wrote the first version of the calendar, email, weather, web and deadline skills. I fixed the time zone and HTML email bugs that I found in live tests.
+* `jobs/`: Codex wrote the first version of the scheduler, briefing, alerts and recap. Claude Code helped me rewrite the recap, add email summaries to the briefing and add a catch up window for missed jobs.
+* `memory/state.py`: Codex wrote the first version of snapshot and restore. I checked the archive safety, the database backup and recall after a real restart.
+* `deploy/`: Codex wrote the first version of the container and deploy scripts. I checked secrets, the unprivileged user, the bucket mount and Tailscale state. Claude Code helped me limit the tools on each platform.
 
-## Verification record
+I read the course scripts to learn the required behavior. I wrote my own versions instead of copying them.
 
-- `.venv/bin/pytest -q -W error::ResourceWarning`: 97 passing on Python 3.14.
-- `.venv/bin/python -m compileall -q router plugins skills jobs memory deploy tests evidence`: PASS.
-- Shell syntax for every `deploy/*.sh` and `local/*.sh`: PASS.
-- Current Cloud Run Instance image: `20261117-final11`, generation `21`, digest `sha256:f49ef01b8827cfa449d3c7e5cf76fb715b328df5242bc3e51fd36446095a10bf`.
-- Validated 51-hour image: `20261112-final3`, digest `sha256:0bf660fbee0f61666699c5aaa070d4900d136fa5ee16c10f6a34f1e07938817d`.
-- Real local, cloud, held, and recovered-local probes: `evidence/live-routing.json`.
-- Live skills/scheduler validation: `evidence/live-skills.json` and `evidence/live-validation.md`.
-- The complete validated lifecycle export is in `evidence/48h-lifecycle.json`; the filtered raw audit export is in `evidence/48h-lifecycle-raw.json`.
+## Verification and Human Work
+
+* All 137 unit tests pass on Python 3.14. Every deploy script passes a syntax check.
+* The 51 hour run used build final3. The submitted build is final26. It has the same code as final25, which I tested for hours. The only change is a higher web search limit. Both logs are in the evidence folder.
+
+AI could not log in to my accounts, approve an email for me, make real time pass for the long run, or record the video. I did those things and checked the results myself.
 
 ## Verification narrative
 
-I did more than run the generated code. I wrote adversarial tests for every routing branch, malformed and oversized HTTP requests, prompt injection, approval identity and payload binding, replay, calendar edge cases, concurrent deduplication, and malicious snapshot paths. I also traced real requests through the public endpoint and Cloud Logging, stopped Ollama to verify cloud fallback and private-task holding, planted an injection in the throwaway inbox, and performed a same-image cloud stop/start that restored GCS state, Telegram, scheduling, Tailscale, local inference, and the remembered project value.
+I did not just run the code AI gave me. I wrote tests that attack each routing path. They also cover bad requests, prompt injection, approvals, replay and calendar edge cases. I traced real requests in Cloud Logging. I stopped Ollama to check that private work was held. I planted fake attacks in the test inbox. I restarted the instance and checked that its memory came back.
 
-The final professor-style pass found one additional public-boundary defect: an authenticated top-level JSON array caused Hermes to raise an internal error. I added request-shape validation and a regression test, deployed generation 16, and verified that malformed JSON and non-object JSON now fail with HTTP 400 while valid local, cloud, private, calendar, email, and deadline requests still work.
+The November 18 review tested the live system and found these problems:
 
-A deeper inbox/weather rehearsal found two more operational gaps. The original email tool could inspect only unread mail and ignored HTML-only bodies, while Open-Meteo repeatedly timed out during TLS setup from both the Mac and cloud instance. I added bounded full-inbox and exact-sender search, visible-text extraction for HTML-only messages, HTML attachment isolation, and IMAP-filter validation. A live synthetic HTML injection was neutralized without changing the Sent count. I replaced the unavailable weather provider with the keyless NOAA/National Weather Service API; the cloud weather tool and delivered briefing both returned live weather, with `weatherAvailable=true` in structured logs.
+* **Critical:** the web chat could use the Hermes `terminal` tool. A test ran `id` as the agent. I limited the tools on each platform. The router now logs the nine tools it offers, which proves the fix.
+* **Privacy:** a private message followed by a public question went to the cloud with the full history. Now privacy covers the whole conversation. I checked this live with Ollama on and off.
+* **Approvals:** single use approval was claimed but not enforced on the live path. Now it is.
+* **Recap and briefing:** the recap had no preview of tomorrow, and the briefing had no email summaries. A restart at the wrong minute could also skip them. I fixed all three.
+* **Calendar and memory:** conflicts showed raw IDs, there was no week view, and memory recall was unreliable. I fixed all three.
 
-The final video rehearsal found that Hermes could still choose its unconfigured hosted Gmail connector for a natural-language inbox request. I disabled hosted connectors in Hermes configuration, made `a3_email_unread` the authoritative profile rule, and added explicit `messageCount`, `urgentCount`, and `priority` output. Three consecutive live requests using only “Summarize my unread emails” returned ten unread messages and one urgent message, with zero connector warnings. I also moved the two synthetic deadlines to November 20 and 22 and made the managed profile/deadline files refresh on deployment.
+A last check against the grading post showed that graders look for drafts in Gmail Drafts. My tool saved drafts to a file on the server instead. Now drafts go into Gmail Drafts, and they can never be sent from there. I checked it on the test account. Drafts went from 0 to 1, and Sent stayed at 12. Alerts now also land in the test inbox. Real NIM rate limits and server errors now fall back to Gemma or a second NIM model.
+
+The final test of the deployed build found three more problems:
+
+* The urgent email was 16th of 23 unread, but the tool read only the newest 10. It said nothing was urgent. Now it scans 50 messages and puts urgent mail first.
+* My logs never showed the rate limit test. A Simulate 429 switch now shows `rate_limited` routing live.
+* My own test with a huge request made Cloud Run restart the instance. I fixed it and sent the test five more times. It did not restart again.
 
 ## What I learned
 
-AI could draft implementation quickly, but it could not prove that the external accounts, network path, or long-running deployment actually worked. I had to authorize the test services, distinguish a Cloud Run Instance from a service, inspect real provider failures, and preserve honest 51-hour evidence rather than treating unit tests as operational proof. I also learned that persistence must include framework state and identity—not just a user memory file—and that a human approval claim is only credible when identity, exact payload, expiration, and one-time consumption are enforced together.
+AI wrote code fast, but it could not prove that my accounts, network or long run really worked. My unit tests passed while the live agent still had a shell tool I never asked for. Framework defaults are part of the attack surface. The only good check was to log what the model was really offered. I also learned that saving memory means saving the framework state too. An approval is only real if the code checks the person, the exact message, the time limit and single use.

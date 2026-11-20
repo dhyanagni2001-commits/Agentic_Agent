@@ -15,3 +15,5 @@ evidence/*.zip
 *.INVALID_DO_NOT_USE
 published/deadline-tracker/
 evidence/live-skill-state/
+*.mp4
+*.mov

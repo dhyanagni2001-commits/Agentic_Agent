@@ -1,4 +1,8 @@
-"""Read-only IMAP summaries and local drafts; this module cannot send mail."""
+"""IMAP summaries, Gmail drafts, and approval-gated SMTP sending.
+
+Drafts and alert copies are written with IMAP APPEND into the test mailbox;
+that stores a message in a folder and never sends it, so Sent stays unchanged.
+"""
 
 from __future__ import annotations
 
@@ -13,6 +17,7 @@ from pathlib import Path
 import re
 import smtplib
 import tempfile
+import time
 from typing import Iterable
 from email.message import EmailMessage
 
@@ -124,6 +129,62 @@ class ImapReader:
                 if status == "OK" and payload and isinstance(payload[0], tuple):
                     result.append(parse_message(payload[0][1]))
             return result
+
+
+_ADDRESS = re.compile(r"[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+")
+
+
+def _header(value: str, limit: int = 300) -> str:
+    """Single-line header value (blocks CR/LF header injection)."""
+    return " ".join(str(value).split())[:limit]
+
+
+def _drafts_folder(client: imaplib.IMAP4) -> str:
+    status, rows = client.list()
+    if status == "OK":
+        for row in rows or []:
+            line = row.decode("utf-8", "replace") if isinstance(row, bytes) else str(row)
+            if "\\Drafts" in line:
+                name = line.rsplit(' "/" ', 1)[-1].strip()
+                return name if name.startswith('"') else f'"{name}"'
+    return '"[Gmail]/Drafts"'
+
+
+def _append(host: str, username: str, password: str, message: EmailMessage, *, drafts: bool, flags: str, port: int = 993) -> str:
+    if not host or not username or not password:
+        raise RuntimeError("IMAP is not configured")
+    with imaplib.IMAP4_SSL(host, port, timeout=20) as client:
+        client.login(username, password)
+        folder = _drafts_folder(client) if drafts else "INBOX"
+        status, _ = client.append(folder, flags, imaplib.Time2Internaldate(time.time()), message.as_bytes())
+        if status != "OK":
+            raise RuntimeError("IMAP append failed")
+    return folder.strip('"')
+
+
+def save_gmail_draft(
+    host: str, username: str, password: str, recipient: str, subject: str, body: str, *, port: int = 993,
+) -> str:
+    """Store a draft in the mailbox's Drafts folder. Never sends; any well-formed recipient is allowed."""
+    recipient = normalize_email(recipient)
+    if not _ADDRESS.fullmatch(recipient or ""):
+        raise ValueError("recipient must be one email address")
+    message = EmailMessage()
+    message["From"] = username
+    message["To"] = recipient
+    message["Subject"] = _header(subject) or "(no subject)"
+    message.set_content(str(body)[:20_000])
+    return _append(host, username, password, message, drafts=True, flags="(\\Draft)", port=port)
+
+
+def deliver_alert_copy(host: str, username: str, password: str, text: str, *, port: int = 993) -> str:
+    """Place a copy of a proactive alert in the test inbox (marked read, so it never re-triggers alerts)."""
+    message = EmailMessage()
+    message["From"] = f"A3 Assistant <{username}>"
+    message["To"] = username
+    message["Subject"] = _header(f"[A3 alert] {text.splitlines()[0] if text else 'Alert'}", 200)
+    message.set_content(f"{text[:4000]}\n\nThis proactive alert was also delivered to Telegram. It was placed in this inbox directly and was not sent.")
+    return _append(host, username, password, message, drafts=False, flags="(\\Seen)", port=port)
 
 
 def save_draft(directory: str | Path, recipient: str, subject: str, body: str, *, allowlist: Iterable[str]) -> Path:
